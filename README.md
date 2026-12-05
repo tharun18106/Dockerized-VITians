@@ -1,63 +1,41 @@
-# AI + Cloud Hackathon Monorepo
+# Project Sentinel — Autonomous Cloud Operations (Dockerized-VITians)
 
-> Placeholder project name — rename the folder and GitHub repo once finalized.
+TRIVORA 2026 prototype demonstrating **Observe → Detect → Investigate (Multi-Agent AI RCA) → Safeguard & Remediate → Verify → Learn**.
 
-## Structure
+## Quick Start (Local)
 
-```text
-.
-├── frontend/        # React + Vite dashboard UI
-├── backend/         # FastAPI server (AI + Cloud endpoints)
-├── docs/            # API contract & architecture notes
-├── scripts/         # Local dev & helper scripts
-├── .env.example     # Shared environment template
-└── README.md        # Setup & API contract overview
-```
+1. **Configure `.env`** at the repo root:
+   ```bash
+   cp .env.example .env
+   # Add GEMINI_API_KEY (optional — safe heuristic fallback works offline too)
+   ```
 
-## Quick Start
+2. **Start Backend** (`/backend`):
+   ```bash
+   cd backend
+   source .venv/bin/activate
+   pip install -r requirements.txt
+   uvicorn main:app --reload --port 8000
+   ```
 
-### 1. Configure environment
+3. **Start Frontend** (`/frontend`):
+   ```bash
+   cd frontend
+   npm install
+   npm run dev
+   ```
+   Open `http://localhost:5173`.
+
+## Run with Docker Compose
 ```bash
-cp .env.example .env
+docker compose up --build
 ```
-Fill in your `GEMINI_API_KEY` and cloud variables inside `.env`.
 
-### 2. Start the Backend (`/backend`)
+## AI Output Evaluation
 ```bash
-cd backend
-python3 -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-uvicorn main:app --reload --port 8000
+backend/.venv/bin/python scripts/eval_ai.py
 ```
-Verify: open `http://localhost:8000/health`
 
-### 3. Start the Frontend (`/frontend`)
-```bash
-cd frontend
-npm install
-npm run dev
-```
-Verify: open `http://localhost:5173` — it should display `"status": "ok"` from the backend with no CORS errors.
-
----
-
-## API Contract (v0.1)
-
-See [docs/API_CONTRACT.md](docs/API_CONTRACT.md) for full request/response schemas.
-
-| Method | Endpoint | Purpose | Status |
-| :--- | :--- | :--- | :--- |
-| `GET` | `/health` | Connectivity, CORS & env check | Ready |
-| `POST` | `/api/analyze` | Primary AI + Cloud action (stubbed) | Stubbed |
-
----
-
-## Team Git Workflow (4 Members)
-- **Never commit directly to `main`** once the skeleton is pushed.
-- Create feature branches:
-  - `feat/frontend-ui`
-  - `feat/backend-cloud`
-  - `feat/ai-pipeline`
-  - `chore/demo-scripts`
-- Merge via PRs at integration checkpoints.
+## Documentation
+- [API Contract](docs/API_CONTRACT.md)
+- [Architecture & Cloud Deployment](docs/ARCHITECTURE.md)

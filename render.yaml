@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: project-sentinel-backend
+    runtime: docker
+    dockerfilePath: ./backend/Dockerfile
+    dockerContext: ./backend
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: FRONTEND_URL
+        sync: false
+      - key: CLOUD_PROVIDER
+        value: render
+

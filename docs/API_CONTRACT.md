@@ -1,45 +1,21 @@
-# API Contract (Frontend ↔ Backend)
+# Project Sentinel API Contract (Frontend ↔ Backend)
 
-Lock this contract early so Frontend and Backend/AI can develop in parallel using mock data.
+## Track 1 — Target Services & Chaos (`/services`)
+- `GET /services/telemetry` -> live metrics, 20-point sparkline `series`, `edges`, `logs`, `fault_catalog`, and `recovery_actions`.
+- `POST /services/chaos` -> `{ "fault_type": "cpu_spike | memory_leak | bad_deploy | db_pool_exhaustion | traffic_surge", "service_id"?: string }`
+- `POST /services/recover` -> `{ "service_id": string, "action": "restart_service | scale_replicas | flush_cache | rollback_deploy | reset_db_pool" }`
+- `POST /services/reset` -> resets all services to healthy baseline.
 
----
+## Track 2 — Sentinel Detector, Safeguards & Verifier (`/sentinel`)
+- `GET /sentinel/state` -> `{ autonomous_mode, stats, incidents, audit_log, knowledge_base }` (SQLite-persisted).
+- `POST /sentinel/mode` -> `{ "autonomous_mode": boolean }`
+- `POST /sentinel/scan` -> polls telemetry, runs Z-score + threshold anomaly detection, invokes 4-agent AI RCA, auto-executes low-risk remediation (when autonomous), or pauses medium/high-risk actions for human approval.
+- `POST /sentinel/incidents/{id}/approve` -> `{ "action"?: string, "service_id"?: string, "approved_by"?: string }` -> executes remediation and runs **Recovery Verification** + MTTR calculation.
+- `POST /sentinel/incidents/{id}/reject` -> logs human rejection.
+- `GET /sentinel/incidents/{id}/report` -> returns downloadable Markdown + JSON Post-Incident Recovery Report.
 
-## 1. `GET /health`
-Verifies backend availability, CORS, and whether required API keys are loaded.
+## Track 3 — AI Agents (`/ai`)
+- `POST /ai/rca` -> runs Observer, Investigator, Predictor/Cost, and Remediator agents directly.
 
-**Response (`200 OK`):**
-```json
-{
-  "status": "ok",
-  "service": "ai-cloud-backend",
-  "ai_key_loaded": false,
-  "cloud_project": "your_project_id_here"
-}
-```
-
----
-
-## 2. `POST /api/analyze` (Stub — Customize for Your Idea)
-Primary endpoint for your core 2-minute demo flow.
-
-**Request:**
-```json
-{
-  "input": "Sample cloud log, architecture prompt, or config payload",
-  "context": {}
-}
-```
-
-**Response (`200 OK`):**
-```json
-{
-  "summary": "High-level diagnosis or result",
-  "recommendations": [
-    "Actionable step 1",
-    "Actionable step 2"
-  ],
-  "metadata": {
-    "source": "stub"
-  }
-}
-```
+## Core Health
+- `GET /health` -> `{ status, service, ai_key_loaded, cloud_provider, cloud_project }`

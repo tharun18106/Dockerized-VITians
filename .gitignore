@@ -14,9 +14,11 @@ backend/.venv/
 venv/
 __pycache__/
 *.pyc
+*.db
 .pytest_cache/
 
 # OS / Editor
 .DS_Store
 .vscode/
 .idea/
+
