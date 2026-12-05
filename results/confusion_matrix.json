@@ -1,0 +1,12 @@
+{
+  "labels": [
+    "normal",
+    "anomaly"
+  ],
+  "metrics": {
+    "false_negative": 197,
+    "false_positive": 95,
+    "true_negative": 914,
+    "true_positive": 4
+  }
+}

@@ -11,6 +11,9 @@ frontend/.vite/
 
 # Python / Backend
 backend/.venv/
+backend/sentinel.db
+backend/*.db-shm
+backend/*.db-wal
 venv/
 __pycache__/
 *.pyc
@@ -22,3 +25,4 @@ __pycache__/
 .vscode/
 .idea/
 
+Dockerized-VITians/

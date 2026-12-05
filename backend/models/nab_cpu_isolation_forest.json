@@ -1,0 +1,26 @@
+{
+  "contamination_assumption": 0.02,
+  "dataset": "Numenta Anomaly Benchmark v1.1 realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv",
+  "feature_names": [
+    "cpu_percent"
+  ],
+  "license": "MIT License; see data/raw/nab/LICENSE.txt",
+  "limitations": [
+    "Univariate CPU-only model; it does not learn memory, latency, HTTP errors, request rate, or restart behavior.",
+    "Anomaly score is an uncalibrated Isolation Forest score, not a probability."
+  ],
+  "model_name": "IsolationForest",
+  "model_status": "trained",
+  "n_estimators": 300,
+  "preprocessing": [
+    "median imputation",
+    "standard scaling"
+  ],
+  "random_state": 17,
+  "scikit_learn_version": "1.6.0",
+  "training_data_path": "C:\\Users\\Sanjay S\\Dockerized-VITians\\data\\processed\\nab\\cpu_train.csv",
+  "training_data_sha256": "7b5b3432907b07de081ad55c205b448d6cc48b4bc1df98fd7a8c217779a72e51",
+  "training_date_utc": "2026-12-05T11:15:34.063411+00:00",
+  "training_policy": "chronological first 70%; anomaly-window observations excluded; evaluation labels never passed to fit",
+  "training_rows": 2621
+}

@@ -1,0 +1,2355 @@
+{
+  "chronological_drift": {
+    "interpretation": "PSI is descriptive; it does not establish a causal mechanism or model degradation by itself.",
+    "periods": [
+      {
+        "anomaly_labels": 0,
+        "anomaly_prevalence": 0.0,
+        "cpu_mean": 46.529667493796524,
+        "cpu_median": 46.238,
+        "cpu_p10": 41.566,
+        "cpu_p90": 52.083600000000004,
+        "cpu_psi_vs_first_30_percent": 0.009857490425625002,
+        "cpu_std": 3.652308820555175,
+        "end": "2014-02-15T23:57:00",
+        "period": "0-10%",
+        "rows": 403,
+        "start": "2014-02-14T14:27:00"
+      },
+      {
+        "anomaly_labels": 0,
+        "anomaly_prevalence": 0.0,
+        "cpu_mean": 46.315444168734494,
+        "cpu_median": 46.11,
+        "cpu_p10": 41.07319999999999,
+        "cpu_p90": 51.7496,
+        "cpu_psi_vs_first_30_percent": 0.004265264149095078,
+        "cpu_std": 3.758712396174496,
+        "end": "2014-02-17T09:32:00",
+        "period": "10-20%",
+        "rows": 403,
+        "start": "2014-02-16T00:02:00"
+      },
+      {
+        "anomaly_labels": 38,
+        "anomaly_prevalence": 0.09429280397022333,
+        "cpu_mean": 46.50664516129032,
+        "cpu_median": 46.214,
+        "cpu_p10": 41.3044,
+        "cpu_p90": 51.9196,
+        "cpu_psi_vs_first_30_percent": 0.008509597979717464,
+        "cpu_std": 3.77409434299429,
+        "end": "2014-02-18T19:07:00",
+        "period": "20-30%",
+        "rows": 403,
+        "start": "2014-02-17T09:37:00"
+      },
+      {
+        "anomaly_labels": 163,
+        "anomaly_prevalence": 0.4044665012406948,
+        "cpu_mean": 44.74832332506204,
+        "cpu_median": 44.342,
+        "cpu_p10": 40.54,
+        "cpu_p90": 49.6608,
+        "cpu_psi_vs_first_30_percent": 0.27854345283416126,
+        "cpu_std": 3.51086463761061,
+        "end": "2014-02-20T04:42:00",
+        "period": "30-40%",
+        "rows": 403,
+        "start": "2014-02-18T19:12:00"
+      },
+      {
+        "anomaly_labels": 0,
+        "anomaly_prevalence": 0.0,
+        "cpu_mean": 43.49578712871288,
+        "cpu_median": 43.118,
+        "cpu_p10": 39.8792,
+        "cpu_p90": 48.2542,
+        "cpu_psi_vs_first_30_percent": 1.8141510626333388,
+        "cpu_std": 2.917354566650599,
+        "end": "2014-02-21T14:22:00",
+        "period": "40-50%",
+        "rows": 404,
+        "start": "2014-02-20T04:47:00"
+      },
+      {
+        "anomaly_labels": 0,
+        "anomaly_prevalence": 0.0,
+        "cpu_mean": 43.50387593052109,
+        "cpu_median": 43.206,
+        "cpu_p10": 39.7696,
+        "cpu_p90": 47.366,
+        "cpu_psi_vs_first_30_percent": 1.8146425918331288,
+        "cpu_std": 2.7847684570349096,
+        "end": "2014-02-22T23:57:00",
+        "period": "50-60%",
+        "rows": 403,
+        "start": "2014-02-21T14:27:00"
+      },
+      {
+        "anomaly_labels": 0,
+        "anomaly_prevalence": 0.0,
+        "cpu_mean": 43.54876923076924,
+        "cpu_median": 43.326,
+        "cpu_p10": 39.6764,
+        "cpu_p90": 47.442,
+        "cpu_psi_vs_first_30_percent": 1.7401389388833528,
+        "cpu_std": 2.886839389606869,
+        "end": "2014-02-24T09:32:00",
+        "period": "60-70%",
+        "rows": 403,
+        "start": "2014-02-23T00:02:00"
+      },
+      {
+        "anomaly_labels": 201,
+        "anomaly_prevalence": 0.4987593052109181,
+        "cpu_mean": 39.92595037220844,
+        "cpu_median": 38.756,
+        "cpu_p10": 37.2428,
+        "cpu_p90": 44.385200000000005,
+        "cpu_psi_vs_first_30_percent": 2.6831414652254857,
+        "cpu_std": 3.310184824256506,
+        "end": "2014-02-25T19:07:00",
+        "period": "70-80%",
+        "rows": 403,
+        "start": "2014-02-24T09:37:00"
+      },
+      {
+        "anomaly_labels": 0,
+        "anomaly_prevalence": 0.0,
+        "cpu_mean": 38.26118610421836,
+        "cpu_median": 38.034,
+        "cpu_p10": 37.2144,
+        "cpu_p90": 39.8548,
+        "cpu_psi_vs_first_30_percent": 12.431937371465727,
+        "cpu_std": 0.9950273548145495,
+        "end": "2014-02-27T04:42:00",
+        "period": "80-90%",
+        "rows": 403,
+        "start": "2014-02-25T19:12:00"
+      },
+      {
+        "anomaly_labels": 0,
+        "anomaly_prevalence": 0.0,
+        "cpu_mean": 38.27909900990099,
+        "cpu_median": 38.098,
+        "cpu_p10": 37.206,
+        "cpu_p90": 39.718,
+        "cpu_psi_vs_first_30_percent": 11.6457816398668,
+        "cpu_std": 0.9555340324796091,
+        "end": "2014-02-28T14:22:00",
+        "period": "90-100%",
+        "rows": 404,
+        "start": "2014-02-27T04:47:00"
+      }
+    ],
+    "reference_period": "first 30% of the series"
+  },
+  "dataset": "NAB v1.1 realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv",
+  "deployment_decision": {
+    "advisory_only": true,
+    "improved_model_demonstrated": false,
+    "reason": "Only one anomaly episode occurs in the walk-forward assessment blocks, and it is not a fresh independent test. Repeated metrics on one univariate series cannot establish generalizable superiority or production readiness.",
+    "required_next_evidence": [
+      "New, representative, labeled future data from multiple independent services or entities.",
+      "A pre-registered operating objective balancing missed incidents, false alerts, and alert burden.",
+      "Independent temporal test evaluation with threshold frozen before opening the test labels.",
+      "Live shadow evaluation against Sentinel telemetry, followed by monitored human-reviewed rollout."
+    ]
+  },
+  "evaluation_type": "retrospective_walk_forward_validation",
+  "feature_leakage_review": {
+    "caveat": "Labels are used to exclude known anomalies from Isolation Forest fitting and to select thresholds in prior validation blocks, never as input features or assessment-time inputs.",
+    "evidence": "Rolling statistics and the expanding baseline use cpu.shift(1); lags and EMA use only current/past observations; current-row deltas/spikes use only the current metric and prior context. Model scalers/imputers are fitted only on each fold's prior training observations.",
+    "result": "No temporal leakage identified in the causal feature formulas reviewed."
+  },
+  "folds": [
+    {
+      "assessment_period": {
+        "anomalies": 0,
+        "end": "2014-02-21T14:22:00",
+        "rows": 404,
+        "start": "2014-02-20T04:47:00"
+      },
+      "fold": 1,
+      "models": {
+        "IsolationForest": {
+          "assessment_metrics": {
+            "accuracy": 0.2202970297029703,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 315,
+              "true_negative": 89,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.7797029702970297,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "assessment_score_mean": -0.11445461889742709,
+          "assessment_score_p90": -0.030441391689143487,
+          "lower_hysteresis_threshold": -0.07729580797505542,
+          "threshold": -0.17728575253897771,
+          "threshold_selection": "maximum validation F1; ties prefer precision then higher threshold",
+          "validation_exceedance_rate": 0.8833746898263027,
+          "validation_metrics": {
+            "accuracy": 0.44168734491315137,
+            "anomaly": 163,
+            "anomaly_prevalence": 0.4044665012406948,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 37,
+              "false_positive": 188,
+              "true_negative": 52,
+              "true_positive": 126
+            },
+            "f1_score": 0.5283018867924528,
+            "false_negative_rate": 0.22699386503067484,
+            "false_positive_rate": 0.7833333333333333,
+            "normal": 240,
+            "precision": 0.4012738853503185,
+            "recall": 0.7730061349693251,
+            "rows": 403
+          }
+        },
+        "RobustMedianMAD": {
+          "assessment_metrics": {
+            "accuracy": 0.25495049504950495,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 301,
+              "true_negative": 103,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.745049504950495,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "assessment_score_mean": 1.0340163574698829,
+          "assessment_score_p90": 2.376717316806547,
+          "lower_hysteresis_threshold": 2.000535792230464,
+          "threshold": 0.3055637290604495,
+          "threshold_selection": "maximum validation F1; ties prefer precision then higher threshold",
+          "validation_exceedance_rate": 0.7543424317617866,
+          "validation_metrics": {
+            "accuracy": 0.4813895781637717,
+            "anomaly": 163,
+            "anomaly_prevalence": 0.4044665012406948,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 39,
+              "false_positive": 170,
+              "true_negative": 70,
+              "true_positive": 124
+            },
+            "f1_score": 0.5426695842450766,
+            "false_negative_rate": 0.2392638036809816,
+            "false_positive_rate": 0.7083333333333334,
+            "normal": 240,
+            "precision": 0.4217687074829932,
+            "recall": 0.7607361963190185,
+            "rows": 403
+          }
+        },
+        "RollingMeanStd": {
+          "assessment_metrics": {
+            "accuracy": 0.3094059405940594,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 279,
+              "true_negative": 125,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.6905940594059405,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "assessment_score_mean": 0.799987080258692,
+          "assessment_score_p90": 1.7657548927516937,
+          "lower_hysteresis_threshold": 1.6933597958403468,
+          "threshold": 0.37701695862602963,
+          "threshold_selection": "maximum validation F1; ties prefer precision then higher threshold",
+          "validation_exceedance_rate": 0.6947890818858561,
+          "validation_metrics": {
+            "accuracy": 0.48883374689826303,
+            "anomaly": 163,
+            "anomaly_prevalence": 0.4044665012406948,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 42,
+              "false_positive": 164,
+              "true_negative": 76,
+              "true_positive": 121
+            },
+            "f1_score": 0.5401785714285714,
+            "false_negative_rate": 0.25766871165644173,
+            "false_positive_rate": 0.6833333333333333,
+            "normal": 240,
+            "precision": 0.4245614035087719,
+            "recall": 0.7423312883435583,
+            "rows": 403
+          }
+        }
+      },
+      "training_period": {
+        "anomaly_labels_excluded_from_fit": 38,
+        "end": "2014-02-18T19:07:00",
+        "normal_fit_rows": 1171,
+        "rows": 1209,
+        "start": "2014-02-14T14:27:00"
+      },
+      "validation_period": {
+        "anomalies": 163,
+        "end": "2014-02-20T04:42:00",
+        "rows": 403,
+        "start": "2014-02-18T19:12:00"
+      }
+    },
+    {
+      "assessment_period": {
+        "anomalies": 0,
+        "end": "2014-02-22T23:57:00",
+        "rows": 403,
+        "start": "2014-02-21T14:27:00"
+      },
+      "fold": 2,
+      "models": {
+        "IsolationForest": {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_score_mean": -0.14806511256127877,
+          "assessment_score_p90": -0.07477077263233656,
+          "lower_hysteresis_threshold": -0.0862905387435201,
+          "threshold": 0.06901569034357358,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01485148514851485,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 404,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          }
+        },
+        "RobustMedianMAD": {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_score_mean": 0.9395813248937191,
+          "assessment_score_p90": 2.0623194686884276,
+          "lower_hysteresis_threshold": 2.380979457682822,
+          "threshold": 3.949764705882322,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.012376237623762377,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 404,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          }
+        },
+        "RollingMeanStd": {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_score_mean": 0.7874717664435175,
+          "assessment_score_p90": 1.6863695506206124,
+          "lower_hysteresis_threshold": 1.768820919675404,
+          "threshold": 2.4465055914747467,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.012376237623762377,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 404,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          }
+        }
+      },
+      "training_period": {
+        "anomaly_labels_excluded_from_fit": 201,
+        "end": "2014-02-20T04:42:00",
+        "normal_fit_rows": 1411,
+        "rows": 1612,
+        "start": "2014-02-14T14:27:00"
+      },
+      "validation_period": {
+        "anomalies": 0,
+        "end": "2014-02-21T14:22:00",
+        "rows": 404,
+        "start": "2014-02-20T04:47:00"
+      }
+    },
+    {
+      "assessment_period": {
+        "anomalies": 0,
+        "end": "2014-02-24T09:32:00",
+        "rows": 403,
+        "start": "2014-02-23T00:02:00"
+      },
+      "fold": 3,
+      "models": {
+        "IsolationForest": {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_score_mean": -0.15628745346492925,
+          "assessment_score_p90": -0.08541021193215963,
+          "lower_hysteresis_threshold": -0.09501355802639078,
+          "threshold": 0.04898946417652872,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "RobustMedianMAD": {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_score_mean": 0.9255565798490859,
+          "assessment_score_p90": 2.0633132024124623,
+          "lower_hysteresis_threshold": 2.063941113490362,
+          "threshold": 3.0865605117565833,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "RollingMeanStd": {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_score_mean": 0.8043425289601215,
+          "assessment_score_p90": 1.713971362299051,
+          "lower_hysteresis_threshold": 1.6877528611258612,
+          "threshold": 2.4499530998486567,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "training_period": {
+        "anomaly_labels_excluded_from_fit": 201,
+        "end": "2014-02-21T14:22:00",
+        "normal_fit_rows": 1815,
+        "rows": 2016,
+        "start": "2014-02-14T14:27:00"
+      },
+      "validation_period": {
+        "anomalies": 0,
+        "end": "2014-02-22T23:57:00",
+        "rows": 403,
+        "start": "2014-02-21T14:27:00"
+      }
+    },
+    {
+      "assessment_period": {
+        "anomalies": 201,
+        "end": "2014-02-25T19:07:00",
+        "rows": 403,
+        "start": "2014-02-24T09:37:00"
+      },
+      "fold": 4,
+      "models": {
+        "IsolationForest": {
+          "assessment_metrics": {
+            "accuracy": 0.2704714640198511,
+            "anomaly": 201,
+            "anomaly_prevalence": 0.4987593052109181,
+            "average_precision": 0.3796853684549916,
+            "confusion_matrix": {
+              "false_negative": 100,
+              "false_positive": 194,
+              "true_negative": 8,
+              "true_positive": 101
+            },
+            "f1_score": 0.40725806451612906,
+            "false_negative_rate": 0.4975124378109453,
+            "false_positive_rate": 0.9603960396039604,
+            "normal": 202,
+            "precision": 0.3423728813559322,
+            "recall": 0.5024875621890548,
+            "rows": 403
+          },
+          "assessment_score_mean": -0.03632623759294557,
+          "assessment_score_p90": 0.060176376418560995,
+          "lower_hysteresis_threshold": -0.07929331997603739,
+          "threshold": 0.022372754407496975,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "RobustMedianMAD": {
+          "assessment_metrics": {
+            "accuracy": 0.456575682382134,
+            "anomaly": 201,
+            "anomaly_prevalence": 0.4987593052109181,
+            "average_precision": 0.4741679426391765,
+            "confusion_matrix": {
+              "false_negative": 197,
+              "false_positive": 22,
+              "true_negative": 180,
+              "true_positive": 4
+            },
+            "f1_score": 0.03524229074889868,
+            "false_negative_rate": 0.9800995024875622,
+            "false_positive_rate": 0.10891089108910891,
+            "normal": 202,
+            "precision": 0.15384615384615385,
+            "recall": 0.01990049751243781,
+            "rows": 403
+          },
+          "assessment_score_mean": 1.1576180496954025,
+          "assessment_score_p90": 2.6442222972973086,
+          "lower_hysteresis_threshold": 2.064597274184932,
+          "threshold": 3.1694590228526356,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "RollingMeanStd": {
+          "assessment_metrics": {
+            "accuracy": 0.5086848635235732,
+            "anomaly": 201,
+            "anomaly_prevalence": 0.4987593052109181,
+            "average_precision": 0.49229599903233107,
+            "confusion_matrix": {
+              "false_negative": 198,
+              "false_positive": 0,
+              "true_negative": 202,
+              "true_positive": 3
+            },
+            "f1_score": 0.029411764705882353,
+            "false_negative_rate": 0.9850746268656716,
+            "false_positive_rate": 0.0,
+            "normal": 202,
+            "precision": 1.0,
+            "recall": 0.014925373134328358,
+            "rows": 403
+          },
+          "assessment_score_mean": 0.7781679658662171,
+          "assessment_score_p90": 1.8182799944102974,
+          "lower_hysteresis_threshold": 1.7145330970309482,
+          "threshold": 2.4418903802792404,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "training_period": {
+        "anomaly_labels_excluded_from_fit": 201,
+        "end": "2014-02-22T23:57:00",
+        "normal_fit_rows": 2218,
+        "rows": 2419,
+        "start": "2014-02-14T14:27:00"
+      },
+      "validation_period": {
+        "anomalies": 0,
+        "end": "2014-02-24T09:32:00",
+        "rows": 403,
+        "start": "2014-02-23T00:02:00"
+      }
+    },
+    {
+      "assessment_period": {
+        "anomalies": 0,
+        "end": "2014-02-27T04:42:00",
+        "rows": 403,
+        "start": "2014-02-25T19:12:00"
+      },
+      "fold": 5,
+      "models": {
+        "IsolationForest": {
+          "assessment_metrics": {
+            "accuracy": 0.20595533498759305,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 320,
+              "true_negative": 83,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.794044665012407,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_score_mean": 0.017614928083440704,
+          "assessment_score_p90": 0.06270766389811477,
+          "lower_hysteresis_threshold": 0.06270766389811477,
+          "threshold": -0.1904626070678807,
+          "threshold_selection": "maximum validation F1; ties prefer precision then higher threshold",
+          "validation_exceedance_rate": 0.9652605459057072,
+          "validation_metrics": {
+            "accuracy": 0.5012406947890818,
+            "anomaly": 201,
+            "anomaly_prevalence": 0.4987593052109181,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 41,
+              "false_positive": 160,
+              "true_negative": 42,
+              "true_positive": 160
+            },
+            "f1_score": 0.6142034548944337,
+            "false_negative_rate": 0.20398009950248755,
+            "false_positive_rate": 0.7920792079207921,
+            "normal": 202,
+            "precision": 0.5,
+            "recall": 0.7960199004975125,
+            "rows": 403
+          }
+        },
+        "RobustMedianMAD": {
+          "assessment_metrics": {
+            "accuracy": 0.20347394540942929,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 321,
+              "true_negative": 82,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.7965260545905707,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_score_mean": 1.1922743637459683,
+          "assessment_score_p90": 3.0456211409294816,
+          "lower_hysteresis_threshold": 2.6489199584199725,
+          "threshold": 0.11813276836157764,
+          "threshold_selection": "maximum validation F1; ties prefer precision then higher threshold",
+          "validation_exceedance_rate": 0.9057071960297767,
+          "validation_metrics": {
+            "accuracy": 0.4987593052109181,
+            "anomaly": 201,
+            "anomaly_prevalence": 0.4987593052109181,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 45,
+              "false_positive": 157,
+              "true_negative": 45,
+              "true_positive": 156
+            },
+            "f1_score": 0.6070038910505836,
+            "false_negative_rate": 0.22388059701492538,
+            "false_positive_rate": 0.7772277227722773,
+            "normal": 202,
+            "precision": 0.4984025559105431,
+            "recall": 0.7761194029850746,
+            "rows": 403
+          }
+        },
+        "RollingMeanStd": {
+          "assessment_metrics": {
+            "accuracy": 0.228287841191067,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 311,
+              "true_negative": 92,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.771712158808933,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_score_mean": 0.7741522510644787,
+          "assessment_score_p90": 1.6687310366815495,
+          "lower_hysteresis_threshold": 1.8236450561387156,
+          "threshold": 0.12953104364850543,
+          "threshold_selection": "maximum validation F1; ties prefer precision then higher threshold",
+          "validation_exceedance_rate": 0.8808933002481389,
+          "validation_metrics": {
+            "accuracy": 0.5136476426799007,
+            "anomaly": 201,
+            "anomaly_prevalence": 0.4987593052109181,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 43,
+              "false_positive": 153,
+              "true_negative": 49,
+              "true_positive": 158
+            },
+            "f1_score": 0.6171875,
+            "false_negative_rate": 0.21393034825870647,
+            "false_positive_rate": 0.7574257425742574,
+            "normal": 202,
+            "precision": 0.5080385852090032,
+            "recall": 0.7860696517412935,
+            "rows": 403
+          }
+        }
+      },
+      "training_period": {
+        "anomaly_labels_excluded_from_fit": 201,
+        "end": "2014-02-24T09:32:00",
+        "normal_fit_rows": 2621,
+        "rows": 2822,
+        "start": "2014-02-14T14:27:00"
+      },
+      "validation_period": {
+        "anomalies": 201,
+        "end": "2014-02-25T19:07:00",
+        "rows": 403,
+        "start": "2014-02-24T09:37:00"
+      }
+    },
+    {
+      "assessment_period": {
+        "anomalies": 0,
+        "end": "2014-02-28T14:22:00",
+        "rows": 404,
+        "start": "2014-02-27T04:47:00"
+      },
+      "fold": 6,
+      "models": {
+        "IsolationForest": {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 404,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "assessment_score_mean": -0.08043700740024372,
+          "assessment_score_p90": 0.012460231249759257,
+          "lower_hysteresis_threshold": 0.01125426119356654,
+          "threshold": 0.07477542970248896,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "RobustMedianMAD": {
+          "assessment_metrics": {
+            "accuracy": 0.9876237623762376,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 5,
+              "true_negative": 399,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.012376237623762377,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "assessment_score_mean": 1.130769822103563,
+          "assessment_score_p90": 2.655001336898387,
+          "lower_hysteresis_threshold": 3.046271241830051,
+          "threshold": 5.68507142857137,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "RollingMeanStd": {
+          "assessment_metrics": {
+            "accuracy": 0.9925742574257426,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 3,
+              "true_negative": 401,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.007425742574257425,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "assessment_score_mean": 0.7942221765161545,
+          "assessment_score_p90": 1.7753268130825104,
+          "lower_hysteresis_threshold": 1.6706126805713388,
+          "threshold": 2.7206878697311474,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "training_period": {
+        "anomaly_labels_excluded_from_fit": 402,
+        "end": "2014-02-25T19:07:00",
+        "normal_fit_rows": 2823,
+        "rows": 3225,
+        "start": "2014-02-14T14:27:00"
+      },
+      "validation_period": {
+        "anomalies": 0,
+        "end": "2014-02-27T04:42:00",
+        "rows": 403,
+        "start": "2014-02-25T19:12:00"
+      }
+    }
+  ],
+  "fresh_independent_future_test_available": false,
+  "fresh_test_limitation": "The series ends on 2014-02-28 and both labeled episodes have already appeared in historical evaluation. Walk-forward assessment is retrospective and does not create an untouched future test.",
+  "historical_reproduction": {
+    "baseline": {
+      "accuracy": 0.3074380165289256,
+      "anomaly": 201,
+      "anomaly_prevalence": 0.16611570247933885,
+      "average_precision": 0.11744118634815859,
+      "confusion_matrix": {
+        "false_negative": 141,
+        "false_positive": 697,
+        "true_negative": 312,
+        "true_positive": 60
+      },
+      "f1_score": 0.12526096033402923,
+      "false_negative_rate": 0.7014925373134329,
+      "false_positive_rate": 0.6907829534192269,
+      "normal": 1009,
+      "precision": 0.07926023778071334,
+      "recall": 0.29850746268656714,
+      "rows": 1210
+    },
+    "baseline_model_sha256": "244c762118f927558a072496cb803d2da115318d28f6a88408a0c2837b9271ca",
+    "challenger": {
+      "accuracy": 0.7586776859504132,
+      "anomaly": 201,
+      "anomaly_prevalence": 0.16611570247933885,
+      "average_precision": 0.16012183247861714,
+      "confusion_matrix": {
+        "false_negative": 197,
+        "false_positive": 95,
+        "true_negative": 914,
+        "true_positive": 4
+      },
+      "f1_score": 0.02666666666666667,
+      "false_negative_rate": 0.9800995024875622,
+      "false_positive_rate": 0.09415262636273539,
+      "normal": 1009,
+      "precision": 0.04040404040404041,
+      "recall": 0.01990049751243781,
+      "rows": 1210
+    },
+    "challenger_model_id": "robust_rolling_median_mad__window20",
+    "fresh_independent_test": false,
+    "limitation": "This period and its anomaly episode were already evaluated and are reproduced only for traceability, not treated as an independent test.",
+    "matches_existing_reports": true,
+    "source_period": {
+      "anomaly_labels": 201,
+      "end": "2014-02-28T14:22:00",
+      "rows": 1210,
+      "start": "2014-02-24T09:37:00"
+    }
+  },
+  "methodology": {
+    "assessment_periods": "six sequential 10% blocks from 40% through 100%; all models use identical blocks",
+    "class_imbalance": "Report anomaly prevalence and confusion counts per fold; PR-AUC is undefined in folds with no positive labels.",
+    "fold_order": "expanding training prefix; immediately preceding 10% validation block; next 10% assessment block",
+    "model_fit": "Isolation Forest is refit per fold using only prior normal-labeled CPU rows; anomaly-labeled training rows are excluded",
+    "pr_auc": "Average precision computed from continuous assessment scores per fold; pooled out-of-fold scores are ranked against each fold's validation-score distribution before aggregation.",
+    "prediction_policy": "shared 2-of-3 activation and three-consecutive-below-lower-threshold resolution",
+    "score_features": {
+      "IsolationForest": "300-tree CPU-only Isolation Forest, contamination 0.02, random_state 17; higher negative decision_function means more anomalous",
+      "RobustMedianMAD": "absolute causal rolling robust z-score with 20 previous observations",
+      "RollingMeanStd": "absolute causal rolling z-score with 60 previous observations"
+    },
+    "selection_objective": "F1 with precision/high-threshold tie-breakers when validation has positives; false-alarm score quantile when it does not. Accuracy is reported descriptively and is never used for selection.",
+    "threshold_selection": "validation labels only: maximize stateful F1, ties prefer precision then higher threshold; if validation has no positives, use the validation-score 99th percentile. Lower hysteresis threshold is the validation-score 90th percentile."
+  },
+  "models": {
+    "IsolationForest": {
+      "assessment_folds": 6,
+      "fold_metrics": [
+        {
+          "assessment_metrics": {
+            "accuracy": 0.2202970297029703,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 315,
+              "true_negative": 89,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.7797029702970297,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-21T14:22:00",
+            "rows": 404,
+            "start": "2014-02-20T04:47:00"
+          },
+          "assessment_score_mean": -0.11445461889742709,
+          "assessment_score_p90": -0.030441391689143487,
+          "fold": 1,
+          "lower_hysteresis_threshold": -0.07729580797505542,
+          "threshold": -0.17728575253897771,
+          "threshold_selection": "maximum validation F1; ties prefer precision then higher threshold",
+          "validation_exceedance_rate": 0.8833746898263027,
+          "validation_metrics": {
+            "accuracy": 0.44168734491315137,
+            "anomaly": 163,
+            "anomaly_prevalence": 0.4044665012406948,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 37,
+              "false_positive": 188,
+              "true_negative": 52,
+              "true_positive": 126
+            },
+            "f1_score": 0.5283018867924528,
+            "false_negative_rate": 0.22699386503067484,
+            "false_positive_rate": 0.7833333333333333,
+            "normal": 240,
+            "precision": 0.4012738853503185,
+            "recall": 0.7730061349693251,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 163,
+            "end": "2014-02-20T04:42:00",
+            "rows": 403,
+            "start": "2014-02-18T19:12:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-22T23:57:00",
+            "rows": 403,
+            "start": "2014-02-21T14:27:00"
+          },
+          "assessment_score_mean": -0.14806511256127877,
+          "assessment_score_p90": -0.07477077263233656,
+          "fold": 2,
+          "lower_hysteresis_threshold": -0.0862905387435201,
+          "threshold": 0.06901569034357358,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01485148514851485,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 404,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "validation_period": {
+            "anomalies": 0,
+            "end": "2014-02-21T14:22:00",
+            "rows": 404,
+            "start": "2014-02-20T04:47:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-24T09:32:00",
+            "rows": 403,
+            "start": "2014-02-23T00:02:00"
+          },
+          "assessment_score_mean": -0.15628745346492925,
+          "assessment_score_p90": -0.08541021193215963,
+          "fold": 3,
+          "lower_hysteresis_threshold": -0.09501355802639078,
+          "threshold": 0.04898946417652872,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 0,
+            "end": "2014-02-22T23:57:00",
+            "rows": 403,
+            "start": "2014-02-21T14:27:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 0.2704714640198511,
+            "anomaly": 201,
+            "anomaly_prevalence": 0.4987593052109181,
+            "average_precision": 0.3796853684549916,
+            "confusion_matrix": {
+              "false_negative": 100,
+              "false_positive": 194,
+              "true_negative": 8,
+              "true_positive": 101
+            },
+            "f1_score": 0.40725806451612906,
+            "false_negative_rate": 0.4975124378109453,
+            "false_positive_rate": 0.9603960396039604,
+            "normal": 202,
+            "precision": 0.3423728813559322,
+            "recall": 0.5024875621890548,
+            "rows": 403
+          },
+          "assessment_period": {
+            "anomalies": 201,
+            "end": "2014-02-25T19:07:00",
+            "rows": 403,
+            "start": "2014-02-24T09:37:00"
+          },
+          "assessment_score_mean": -0.03632623759294557,
+          "assessment_score_p90": 0.060176376418560995,
+          "fold": 4,
+          "lower_hysteresis_threshold": -0.07929331997603739,
+          "threshold": 0.022372754407496975,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 0,
+            "end": "2014-02-24T09:32:00",
+            "rows": 403,
+            "start": "2014-02-23T00:02:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 0.20595533498759305,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 320,
+              "true_negative": 83,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.794044665012407,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-27T04:42:00",
+            "rows": 403,
+            "start": "2014-02-25T19:12:00"
+          },
+          "assessment_score_mean": 0.017614928083440704,
+          "assessment_score_p90": 0.06270766389811477,
+          "fold": 5,
+          "lower_hysteresis_threshold": 0.06270766389811477,
+          "threshold": -0.1904626070678807,
+          "threshold_selection": "maximum validation F1; ties prefer precision then higher threshold",
+          "validation_exceedance_rate": 0.9652605459057072,
+          "validation_metrics": {
+            "accuracy": 0.5012406947890818,
+            "anomaly": 201,
+            "anomaly_prevalence": 0.4987593052109181,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 41,
+              "false_positive": 160,
+              "true_negative": 42,
+              "true_positive": 160
+            },
+            "f1_score": 0.6142034548944337,
+            "false_negative_rate": 0.20398009950248755,
+            "false_positive_rate": 0.7920792079207921,
+            "normal": 202,
+            "precision": 0.5,
+            "recall": 0.7960199004975125,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 201,
+            "end": "2014-02-25T19:07:00",
+            "rows": 403,
+            "start": "2014-02-24T09:37:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 404,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-28T14:22:00",
+            "rows": 404,
+            "start": "2014-02-27T04:47:00"
+          },
+          "assessment_score_mean": -0.08043700740024372,
+          "assessment_score_p90": 0.012460231249759257,
+          "fold": 6,
+          "lower_hysteresis_threshold": 0.01125426119356654,
+          "threshold": 0.07477542970248896,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 0,
+            "end": "2014-02-27T04:42:00",
+            "rows": 403,
+            "start": "2014-02-25T19:12:00"
+          }
+        }
+      ],
+      "out_of_fold_metrics": {
+        "accuracy": 0.6161157024793389,
+        "anomaly": 201,
+        "anomaly_prevalence": 0.08305785123966943,
+        "average_precision": 0.17467851363322423,
+        "confusion_matrix": {
+          "false_negative": 100,
+          "false_positive": 829,
+          "true_negative": 1390,
+          "true_positive": 101
+        },
+        "f1_score": 0.1786030061892131,
+        "false_negative_rate": 0.4975124378109453,
+        "false_positive_rate": 0.37359170797656605,
+        "normal": 2219,
+        "precision": 0.1086021505376344,
+        "recall": 0.5024875621890548,
+        "rows": 2420
+      },
+      "positive_assessment_folds": 1,
+      "thresholds_selected_on": "validation window only; F1 when positive labels exist, otherwise nominal 99th percentile score"
+    },
+    "RobustMedianMAD": {
+      "assessment_folds": 6,
+      "fold_metrics": [
+        {
+          "assessment_metrics": {
+            "accuracy": 0.25495049504950495,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 301,
+              "true_negative": 103,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.745049504950495,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-21T14:22:00",
+            "rows": 404,
+            "start": "2014-02-20T04:47:00"
+          },
+          "assessment_score_mean": 1.0340163574698829,
+          "assessment_score_p90": 2.376717316806547,
+          "fold": 1,
+          "lower_hysteresis_threshold": 2.000535792230464,
+          "threshold": 0.3055637290604495,
+          "threshold_selection": "maximum validation F1; ties prefer precision then higher threshold",
+          "validation_exceedance_rate": 0.7543424317617866,
+          "validation_metrics": {
+            "accuracy": 0.4813895781637717,
+            "anomaly": 163,
+            "anomaly_prevalence": 0.4044665012406948,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 39,
+              "false_positive": 170,
+              "true_negative": 70,
+              "true_positive": 124
+            },
+            "f1_score": 0.5426695842450766,
+            "false_negative_rate": 0.2392638036809816,
+            "false_positive_rate": 0.7083333333333334,
+            "normal": 240,
+            "precision": 0.4217687074829932,
+            "recall": 0.7607361963190185,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 163,
+            "end": "2014-02-20T04:42:00",
+            "rows": 403,
+            "start": "2014-02-18T19:12:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-22T23:57:00",
+            "rows": 403,
+            "start": "2014-02-21T14:27:00"
+          },
+          "assessment_score_mean": 0.9395813248937191,
+          "assessment_score_p90": 2.0623194686884276,
+          "fold": 2,
+          "lower_hysteresis_threshold": 2.380979457682822,
+          "threshold": 3.949764705882322,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.012376237623762377,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 404,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "validation_period": {
+            "anomalies": 0,
+            "end": "2014-02-21T14:22:00",
+            "rows": 404,
+            "start": "2014-02-20T04:47:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-24T09:32:00",
+            "rows": 403,
+            "start": "2014-02-23T00:02:00"
+          },
+          "assessment_score_mean": 0.9255565798490859,
+          "assessment_score_p90": 2.0633132024124623,
+          "fold": 3,
+          "lower_hysteresis_threshold": 2.063941113490362,
+          "threshold": 3.0865605117565833,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 0,
+            "end": "2014-02-22T23:57:00",
+            "rows": 403,
+            "start": "2014-02-21T14:27:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 0.456575682382134,
+            "anomaly": 201,
+            "anomaly_prevalence": 0.4987593052109181,
+            "average_precision": 0.4741679426391765,
+            "confusion_matrix": {
+              "false_negative": 197,
+              "false_positive": 22,
+              "true_negative": 180,
+              "true_positive": 4
+            },
+            "f1_score": 0.03524229074889868,
+            "false_negative_rate": 0.9800995024875622,
+            "false_positive_rate": 0.10891089108910891,
+            "normal": 202,
+            "precision": 0.15384615384615385,
+            "recall": 0.01990049751243781,
+            "rows": 403
+          },
+          "assessment_period": {
+            "anomalies": 201,
+            "end": "2014-02-25T19:07:00",
+            "rows": 403,
+            "start": "2014-02-24T09:37:00"
+          },
+          "assessment_score_mean": 1.1576180496954025,
+          "assessment_score_p90": 2.6442222972973086,
+          "fold": 4,
+          "lower_hysteresis_threshold": 2.064597274184932,
+          "threshold": 3.1694590228526356,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 0,
+            "end": "2014-02-24T09:32:00",
+            "rows": 403,
+            "start": "2014-02-23T00:02:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 0.20347394540942929,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 321,
+              "true_negative": 82,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.7965260545905707,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-27T04:42:00",
+            "rows": 403,
+            "start": "2014-02-25T19:12:00"
+          },
+          "assessment_score_mean": 1.1922743637459683,
+          "assessment_score_p90": 3.0456211409294816,
+          "fold": 5,
+          "lower_hysteresis_threshold": 2.6489199584199725,
+          "threshold": 0.11813276836157764,
+          "threshold_selection": "maximum validation F1; ties prefer precision then higher threshold",
+          "validation_exceedance_rate": 0.9057071960297767,
+          "validation_metrics": {
+            "accuracy": 0.4987593052109181,
+            "anomaly": 201,
+            "anomaly_prevalence": 0.4987593052109181,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 45,
+              "false_positive": 157,
+              "true_negative": 45,
+              "true_positive": 156
+            },
+            "f1_score": 0.6070038910505836,
+            "false_negative_rate": 0.22388059701492538,
+            "false_positive_rate": 0.7772277227722773,
+            "normal": 202,
+            "precision": 0.4984025559105431,
+            "recall": 0.7761194029850746,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 201,
+            "end": "2014-02-25T19:07:00",
+            "rows": 403,
+            "start": "2014-02-24T09:37:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 0.9876237623762376,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 5,
+              "true_negative": 399,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.012376237623762377,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-28T14:22:00",
+            "rows": 404,
+            "start": "2014-02-27T04:47:00"
+          },
+          "assessment_score_mean": 1.130769822103563,
+          "assessment_score_p90": 2.655001336898387,
+          "fold": 6,
+          "lower_hysteresis_threshold": 3.046271241830051,
+          "threshold": 5.68507142857137,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 0,
+            "end": "2014-02-27T04:42:00",
+            "rows": 403,
+            "start": "2014-02-25T19:12:00"
+          }
+        }
+      ],
+      "out_of_fold_metrics": {
+        "accuracy": 0.6504132231404959,
+        "anomaly": 201,
+        "anomaly_prevalence": 0.08305785123966943,
+        "average_precision": 0.0979018978071314,
+        "confusion_matrix": {
+          "false_negative": 197,
+          "false_positive": 649,
+          "true_negative": 1570,
+          "true_positive": 4
+        },
+        "f1_score": 0.00936768149882904,
+        "false_negative_rate": 0.9800995024875622,
+        "false_positive_rate": 0.29247408742676884,
+        "normal": 2219,
+        "precision": 0.006125574272588055,
+        "recall": 0.01990049751243781,
+        "rows": 2420
+      },
+      "positive_assessment_folds": 1,
+      "thresholds_selected_on": "validation window only; F1 when positive labels exist, otherwise nominal 99th percentile score"
+    },
+    "RollingMeanStd": {
+      "assessment_folds": 6,
+      "fold_metrics": [
+        {
+          "assessment_metrics": {
+            "accuracy": 0.3094059405940594,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 279,
+              "true_negative": 125,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.6905940594059405,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-21T14:22:00",
+            "rows": 404,
+            "start": "2014-02-20T04:47:00"
+          },
+          "assessment_score_mean": 0.799987080258692,
+          "assessment_score_p90": 1.7657548927516937,
+          "fold": 1,
+          "lower_hysteresis_threshold": 1.6933597958403468,
+          "threshold": 0.37701695862602963,
+          "threshold_selection": "maximum validation F1; ties prefer precision then higher threshold",
+          "validation_exceedance_rate": 0.6947890818858561,
+          "validation_metrics": {
+            "accuracy": 0.48883374689826303,
+            "anomaly": 163,
+            "anomaly_prevalence": 0.4044665012406948,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 42,
+              "false_positive": 164,
+              "true_negative": 76,
+              "true_positive": 121
+            },
+            "f1_score": 0.5401785714285714,
+            "false_negative_rate": 0.25766871165644173,
+            "false_positive_rate": 0.6833333333333333,
+            "normal": 240,
+            "precision": 0.4245614035087719,
+            "recall": 0.7423312883435583,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 163,
+            "end": "2014-02-20T04:42:00",
+            "rows": 403,
+            "start": "2014-02-18T19:12:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-22T23:57:00",
+            "rows": 403,
+            "start": "2014-02-21T14:27:00"
+          },
+          "assessment_score_mean": 0.7874717664435175,
+          "assessment_score_p90": 1.6863695506206124,
+          "fold": 2,
+          "lower_hysteresis_threshold": 1.768820919675404,
+          "threshold": 2.4465055914747467,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.012376237623762377,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 404,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "validation_period": {
+            "anomalies": 0,
+            "end": "2014-02-21T14:22:00",
+            "rows": 404,
+            "start": "2014-02-20T04:47:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-24T09:32:00",
+            "rows": 403,
+            "start": "2014-02-23T00:02:00"
+          },
+          "assessment_score_mean": 0.8043425289601215,
+          "assessment_score_p90": 1.713971362299051,
+          "fold": 3,
+          "lower_hysteresis_threshold": 1.6877528611258612,
+          "threshold": 2.4499530998486567,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 0,
+            "end": "2014-02-22T23:57:00",
+            "rows": 403,
+            "start": "2014-02-21T14:27:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 0.5086848635235732,
+            "anomaly": 201,
+            "anomaly_prevalence": 0.4987593052109181,
+            "average_precision": 0.49229599903233107,
+            "confusion_matrix": {
+              "false_negative": 198,
+              "false_positive": 0,
+              "true_negative": 202,
+              "true_positive": 3
+            },
+            "f1_score": 0.029411764705882353,
+            "false_negative_rate": 0.9850746268656716,
+            "false_positive_rate": 0.0,
+            "normal": 202,
+            "precision": 1.0,
+            "recall": 0.014925373134328358,
+            "rows": 403
+          },
+          "assessment_period": {
+            "anomalies": 201,
+            "end": "2014-02-25T19:07:00",
+            "rows": 403,
+            "start": "2014-02-24T09:37:00"
+          },
+          "assessment_score_mean": 0.7781679658662171,
+          "assessment_score_p90": 1.8182799944102974,
+          "fold": 4,
+          "lower_hysteresis_threshold": 1.7145330970309482,
+          "threshold": 2.4418903802792404,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 0,
+            "end": "2014-02-24T09:32:00",
+            "rows": 403,
+            "start": "2014-02-23T00:02:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 0.228287841191067,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 311,
+              "true_negative": 92,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.771712158808933,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-27T04:42:00",
+            "rows": 403,
+            "start": "2014-02-25T19:12:00"
+          },
+          "assessment_score_mean": 0.7741522510644787,
+          "assessment_score_p90": 1.6687310366815495,
+          "fold": 5,
+          "lower_hysteresis_threshold": 1.8236450561387156,
+          "threshold": 0.12953104364850543,
+          "threshold_selection": "maximum validation F1; ties prefer precision then higher threshold",
+          "validation_exceedance_rate": 0.8808933002481389,
+          "validation_metrics": {
+            "accuracy": 0.5136476426799007,
+            "anomaly": 201,
+            "anomaly_prevalence": 0.4987593052109181,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 43,
+              "false_positive": 153,
+              "true_negative": 49,
+              "true_positive": 158
+            },
+            "f1_score": 0.6171875,
+            "false_negative_rate": 0.21393034825870647,
+            "false_positive_rate": 0.7574257425742574,
+            "normal": 202,
+            "precision": 0.5080385852090032,
+            "recall": 0.7860696517412935,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 201,
+            "end": "2014-02-25T19:07:00",
+            "rows": 403,
+            "start": "2014-02-24T09:37:00"
+          }
+        },
+        {
+          "assessment_metrics": {
+            "accuracy": 0.9925742574257426,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 3,
+              "true_negative": 401,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.007425742574257425,
+            "normal": 404,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 404
+          },
+          "assessment_period": {
+            "anomalies": 0,
+            "end": "2014-02-28T14:22:00",
+            "rows": 404,
+            "start": "2014-02-27T04:47:00"
+          },
+          "assessment_score_mean": 0.7942221765161545,
+          "assessment_score_p90": 1.7753268130825104,
+          "fold": 6,
+          "lower_hysteresis_threshold": 1.6706126805713388,
+          "threshold": 2.7206878697311474,
+          "threshold_selection": "99th percentile of validation scores (no validation positives)",
+          "validation_exceedance_rate": 0.01240694789081886,
+          "validation_metrics": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "anomaly_prevalence": 0.0,
+            "average_precision": null,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          },
+          "validation_period": {
+            "anomalies": 0,
+            "end": "2014-02-27T04:42:00",
+            "rows": 403,
+            "start": "2014-02-25T19:12:00"
+          }
+        }
+      ],
+      "out_of_fold_metrics": {
+        "accuracy": 0.6731404958677686,
+        "anomaly": 201,
+        "anomaly_prevalence": 0.08305785123966943,
+        "average_precision": 0.08368181616849547,
+        "confusion_matrix": {
+          "false_negative": 198,
+          "false_positive": 593,
+          "true_negative": 1626,
+          "true_positive": 3
+        },
+        "f1_score": 0.0075282308657465494,
+        "false_negative_rate": 0.9850746268656716,
+        "false_positive_rate": 0.2672374943668319,
+        "normal": 2219,
+        "precision": 0.0050335570469798654,
+        "recall": 0.014925373134328358,
+        "rows": 2420
+      },
+      "positive_assessment_folds": 1,
+      "thresholds_selected_on": "validation window only; F1 when positive labels exist, otherwise nominal 99th percentile score"
+    }
+  },
+  "source_period": {
+    "end": "2014-02-28T14:22:00",
+    "start": "2014-02-14T14:27:00"
+  },
+  "source_rows": 4032
+}

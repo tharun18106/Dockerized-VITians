@@ -8,7 +8,15 @@ if [[ ! -f "$ROOT_DIR/.env" ]]; then
   echo "Created .env from .env.example"
 fi
 
-echo "Starting backend on http://localhost:8000 ..."
+echo "Starting demo Order API on http://localhost:8001 ..."
+(
+  cd "$ROOT_DIR/backend"
+  source .venv/bin/activate
+  uvicorn order_api:app --reload --port 8001
+) &
+ORDER_API_PID=$!
+
+echo "Starting Sentinel API on http://localhost:8000 ..."
 (
   cd "$ROOT_DIR/backend"
   source .venv/bin/activate
@@ -23,6 +31,6 @@ echo "Starting frontend on http://localhost:5173 ..."
 ) &
 FRONTEND_PID=$!
 
-trap 'kill $BACKEND_PID $FRONTEND_PID 2>/dev/null || true' EXIT
+trap 'kill $ORDER_API_PID $BACKEND_PID $FRONTEND_PID 2>/dev/null || true' EXIT
 wait
 

@@ -1,0 +1,78 @@
+{
+  "limitation": "No positive anomaly labels exist in calibration or validation, so sensitivity/recall could not be optimized without leaking training or final-test labels.",
+  "precision_recall_curve": {
+    "reason": "The validation window has no positive labels; a validation precision-recall curve cannot be estimated.",
+    "status": "undefined"
+  },
+  "profiles": {
+    "balanced": {
+      "calibration_false_positive_rate": 0.052109181141439205,
+      "calibration_quantile": 0.95,
+      "threshold": 2.4965425330813003,
+      "validation_metrics": {
+        "accuracy": 0.9925558312655087,
+        "anomaly": 0,
+        "confusion_matrix": {
+          "false_negative": 0,
+          "false_positive": 3,
+          "true_negative": 400,
+          "true_positive": 0
+        },
+        "f1_score": null,
+        "false_negative_rate": null,
+        "false_positive_rate": 0.007444168734491315,
+        "normal": 403,
+        "precision": 0.0,
+        "recall": null,
+        "rows": 403
+      }
+    },
+    "conservative": {
+      "calibration_false_positive_rate": 0.01240694789081886,
+      "calibration_quantile": 0.99,
+      "threshold": 3.0865605117565833,
+      "validation_metrics": {
+        "accuracy": 1.0,
+        "anomaly": 0,
+        "confusion_matrix": {
+          "false_negative": 0,
+          "false_positive": 0,
+          "true_negative": 403,
+          "true_positive": 0
+        },
+        "f1_score": null,
+        "false_negative_rate": null,
+        "false_positive_rate": 0.0,
+        "normal": 403,
+        "precision": 0.0,
+        "recall": null,
+        "rows": 403
+      }
+    },
+    "sensitive": {
+      "calibration_false_positive_rate": 0.10173697270471464,
+      "calibration_quantile": 0.9,
+      "threshold": 2.063941113490362,
+      "validation_metrics": {
+        "accuracy": 0.9627791563275434,
+        "anomaly": 0,
+        "confusion_matrix": {
+          "false_negative": 0,
+          "false_positive": 15,
+          "true_negative": 388,
+          "true_positive": 0
+        },
+        "f1_score": null,
+        "false_negative_rate": null,
+        "false_positive_rate": 0.03722084367245657,
+        "normal": 403,
+        "precision": 0.0,
+        "recall": null,
+        "rows": 403
+      }
+    }
+  },
+  "selected_candidate": "robust_rolling_median_mad__window20",
+  "selection_data": "calibration period only; never selected using final test labels",
+  "state_policy": "Activation requires at least 2 of the last 3 scores above upper threshold. Active alert resolves only after 3 consecutive scores below the sensitive-profile threshold."
+}

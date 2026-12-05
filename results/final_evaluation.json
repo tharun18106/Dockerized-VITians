@@ -1,0 +1,108 @@
+{
+  "baseline_comparison_test_metrics": {
+    "confusion_matrix": {
+      "false_negative": 141,
+      "false_positive": 697,
+      "true_negative": 312,
+      "true_positive": 60
+    },
+    "f1_score": 0.12526096033402923,
+    "false_negative_rate": 0.7014925373134329,
+    "false_positive_rate": 0.6907829534192269,
+    "precision": 0.07926023778071334,
+    "recall": 0.29850746268656714
+  },
+  "baseline_metrics": {
+    "accuracy": 0.3074380165289256,
+    "anomalous_observations": 201,
+    "confusion_matrix": {
+      "false_negative": 141,
+      "false_positive": 697,
+      "true_negative": 312,
+      "true_positive": 60
+    },
+    "dataset": "NAB realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv",
+    "detection_latency": {
+      "anomaly_episodes": 1,
+      "episodes_detected": 1,
+      "episodes_missed": 0,
+      "mean_detection_latency_seconds": 0.0
+    },
+    "detection_latency_definition": "Time from the first labeled anomalous observation to the first prediction within each contiguous labeled window; does not include service polling or response time.",
+    "evaluation_rows": 1210,
+    "evaluation_type": "public_real_dataset",
+    "f1_score": 0.12526096033402923,
+    "false_positive_rate": 0.6907829534192269,
+    "feature_names": [
+      "cpu_percent"
+    ],
+    "generated_at_utc": "2026-12-05T11:36:19.824206+00:00",
+    "model_name": "IsolationForest",
+    "normal_observations": 1009,
+    "precision": 0.07926023778071334,
+    "recall": 0.29850746268656714,
+    "reproduced_at_utc": "2026-12-05T11:46:18.857679+00:00",
+    "reproduction_source_model_sha256": "244c762118f927558a072496cb803d2da115318d28f6a88408a0c2837b9271ca",
+    "split_method": "chronological; earliest 70% used for training, later 30% held out for evaluation",
+    "warnings": [
+      "This is a point-wise evaluation on one univariate AWS CPU series, not a multi-service production benchmark.",
+      "NAB labels mark anomaly windows; they do not supply incident root causes.",
+      "The Isolation Forest contamination setting is an assumption and the score is not a calibrated probability."
+    ]
+  },
+  "caveat": "The same final segment was evaluated by the previous baseline release. Challenger thresholds were selected without its labels, but this segment is not a genuinely untouched benchmark.",
+  "delta_vs_baseline": {
+    "confusion_matrix": {
+      "false_negative": 56,
+      "false_positive": -602,
+      "true_negative": 602,
+      "true_positive": -56
+    },
+    "f1_score": -0.09859429366736255,
+    "false_negative_rate": 0.2786069651741293,
+    "false_positive_rate": -0.5966303270564915,
+    "false_positive_rate_relative_reduction": 0.8637015781922525,
+    "precision": -0.03885619737667293,
+    "recall": -0.2786069651741293
+  },
+  "deployment_eligible": false,
+  "deployment_reason": "Validation has zero anomaly labels, so recall/precision cannot be selected or verified; held-out benchmark has severe temporal distribution shift.",
+  "evaluation_type": "public_real_dataset_chronological_test",
+  "final_test_is_fresh": false,
+  "metrics": {
+    "accuracy": 0.7586776859504132,
+    "anomaly": 201,
+    "anomaly_episodes": 1,
+    "confusion_matrix": {
+      "false_negative": 197,
+      "false_positive": 95,
+      "true_negative": 914,
+      "true_positive": 4
+    },
+    "f1_score": 0.02666666666666667,
+    "false_negative_rate": 0.9800995024875622,
+    "false_positive_rate": 0.09415262636273539,
+    "normal": 1009,
+    "period_end": "2014-02-28T14:22:00",
+    "period_start": "2014-02-24T09:37:00",
+    "precision": 0.04040404040404041,
+    "recall": 0.01990049751243781,
+    "rows": 1210,
+    "rows_scored": 1210,
+    "severity_counts": {
+      "HIGH": 0,
+      "LOW": 157,
+      "MEDIUM": 99,
+      "NORMAL": 954
+    }
+  },
+  "provisional_targets": {
+    "f1_above_baseline": false,
+    "false_positive_rate_below_20_percent": true,
+    "precision_above_50_percent": false,
+    "recall_above_50_percent": false
+  },
+  "selected_candidate": "robust_rolling_median_mad__window20",
+  "threshold_profile": "conservative",
+  "thresholds_selected_on": "first half of the 50%-60% calibration window"
+}

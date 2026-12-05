@@ -1,0 +1,36 @@
+{
+  "generated_at_utc": "2026-12-05T11:36:19.824206+00:00",
+  "evaluation_type": "public_real_dataset",
+  "dataset": "NAB realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv",
+  "model_name": "IsolationForest",
+  "feature_names": [
+    "cpu_percent"
+  ],
+  "evaluation_rows": 1210,
+  "normal_observations": 1009,
+  "anomalous_observations": 201,
+  "accuracy": 0.3074380165289256,
+  "precision": 0.07926023778071334,
+  "recall": 0.29850746268656714,
+  "f1_score": 0.12526096033402923,
+  "false_positive_rate": 0.6907829534192269,
+  "confusion_matrix": {
+    "true_negative": 312,
+    "false_positive": 697,
+    "false_negative": 141,
+    "true_positive": 60
+  },
+  "detection_latency": {
+    "anomaly_episodes": 1,
+    "episodes_detected": 1,
+    "episodes_missed": 0,
+    "mean_detection_latency_seconds": 0.0
+  },
+  "split_method": "chronological; earliest 70% used for training, later 30% held out for evaluation",
+  "detection_latency_definition": "Time from the first labeled anomalous observation to the first prediction within each contiguous labeled window; does not include service polling or response time.",
+  "warnings": [
+    "This is a point-wise evaluation on one univariate AWS CPU series, not a multi-service production benchmark.",
+    "NAB labels mark anomaly windows; they do not supply incident root causes.",
+    "The Isolation Forest contamination setting is an assumption and the score is not a calibrated probability."
+  ]
+}

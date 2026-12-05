@@ -1,0 +1,212 @@
+{
+  "compatibility_note": "Each NAB CSV is an independent single-metric series. They are never joined into one multivariate frame because their timestamps and units do not establish aligned observations.",
+  "dataset_type": "public_real_dataset",
+  "datasets": [
+    {
+      "anomaly_labels": {
+        "anomaly": 402,
+        "normal": 3630
+      },
+      "columns": [
+        "timestamp",
+        "value",
+        "is_anomaly"
+      ],
+      "data_types": {
+        "is_anomaly": "int8",
+        "timestamp": "datetime64[ns]",
+        "value": "float64"
+      },
+      "duplicate_rows": 0,
+      "duplicate_timestamps": 0,
+      "file_size_bytes": 119229,
+      "id": "nab_aws_ec2_cpu_5f5533",
+      "invalid_timestamps": 0,
+      "mapping": "value is CPU utilization percent and maps to cpu_percent.",
+      "missing_values": {
+        "is_anomaly": 0,
+        "timestamp": 0,
+        "value": 0
+      },
+      "numeric_summary": {
+        "is_anomaly": {
+          "invalid_numeric_values": 0,
+          "max": 1.0,
+          "mean": 0.09970238095238096,
+          "min": 0.0,
+          "quantiles": {
+            "25": 0.0,
+            "50": 0.0,
+            "75": 0.0
+          },
+          "std": 0.2996399240134716
+        },
+        "value": {
+          "invalid_numeric_values": 0,
+          "max": 68.092,
+          "mean": 43.11037160218254,
+          "min": 34.766,
+          "quantiles": {
+            "25": 39.296,
+            "50": 42.918,
+            "75": 46.006
+          },
+          "std": 4.303564641024769
+        }
+      },
+      "path": "raw\\nab\\data\\realAWSCloudwatch\\ec2_cpu_utilization_5f5533.csv",
+      "rows": 4032,
+      "timestamp_end": "2014-02-28T14:22:00",
+      "timestamp_start": "2014-02-14T14:27:00",
+      "timestamps_monotonic": true,
+      "use": "primary_model_train_and_evaluation"
+    },
+    {
+      "anomaly_labels": {
+        "anomaly": 474,
+        "normal": 4256
+      },
+      "columns": [
+        "timestamp",
+        "value",
+        "is_anomaly"
+      ],
+      "data_types": {
+        "is_anomaly": "int8",
+        "timestamp": "datetime64[ns]",
+        "value": "float64"
+      },
+      "duplicate_rows": 6,
+      "duplicate_timestamps": 11,
+      "file_size_bytes": 120827,
+      "id": "nab_aws_ec2_network_in_5abac7",
+      "invalid_timestamps": 0,
+      "mapping": "value is network ingress bytes per interval; no Sentinel feature has the same units.",
+      "missing_values": {
+        "is_anomaly": 0,
+        "timestamp": 0,
+        "value": 0
+      },
+      "numeric_summary": {
+        "is_anomaly": {
+          "invalid_numeric_values": 0,
+          "max": 1.0,
+          "mean": 0.10021141649048626,
+          "min": 0.0,
+          "quantiles": {
+            "25": 0.0,
+            "50": 0.0,
+            "75": 0.0
+          },
+          "std": 0.30031342920161014
+        },
+        "value": {
+          "invalid_numeric_values": 0,
+          "max": 8285420.0,
+          "mean": 118714.64276955604,
+          "min": 42.0,
+          "quantiles": {
+            "25": 42.0,
+            "50": 68.4,
+            "75": 108.0
+          },
+          "std": 775718.730957244
+        }
+      },
+      "path": "raw\\nab\\data\\realAWSCloudwatch\\ec2_network_in_5abac7.csv",
+      "rows": 4730,
+      "timestamp_end": "2014-03-18T03:41:00",
+      "timestamp_start": "2014-03-01T17:36:00",
+      "timestamps_monotonic": true,
+      "use": "inspection_only"
+    },
+    {
+      "anomaly_labels": {
+        "anomaly": 402,
+        "normal": 3630
+      },
+      "columns": [
+        "timestamp",
+        "value",
+        "is_anomaly"
+      ],
+      "data_types": {
+        "is_anomaly": "int8",
+        "timestamp": "datetime64[ns]",
+        "value": "float64"
+      },
+      "duplicate_rows": 0,
+      "duplicate_timestamps": 0,
+      "file_size_bytes": 101052,
+      "id": "nab_aws_elb_request_count_8c0756",
+      "invalid_timestamps": 0,
+      "mapping": "value is requests per interval, not requests_per_second; kept as a separate series.",
+      "missing_values": {
+        "is_anomaly": 0,
+        "timestamp": 0,
+        "value": 0
+      },
+      "numeric_summary": {
+        "is_anomaly": {
+          "invalid_numeric_values": 0,
+          "max": 1.0,
+          "mean": 0.09970238095238096,
+          "min": 0.0,
+          "quantiles": {
+            "25": 0.0,
+            "50": 0.0,
+            "75": 0.0
+          },
+          "std": 0.2996399240134716
+        },
+        "value": {
+          "invalid_numeric_values": 0,
+          "max": 656.0,
+          "mean": 61.83705357142857,
+          "min": 1.0,
+          "quantiles": {
+            "25": 15.0,
+            "50": 48.0,
+            "75": 89.0
+          },
+          "std": 56.66470329405889
+        }
+      },
+      "path": "raw\\nab\\data\\realAWSCloudwatch\\elb_request_count_8c0756.csv",
+      "rows": 4032,
+      "timestamp_end": "2014-04-24T00:39:00",
+      "timestamp_start": "2014-04-10T00:04:00",
+      "timestamps_monotonic": true,
+      "use": "inspection_only"
+    }
+  ],
+  "generated_at_utc": "2026-12-05T11:22:13.534976+00:00",
+  "other_sources_assessed": [
+    {
+      "assessment": "Relevant labeled multivariate server telemetry, but its 38 dimensions are anonymous and no reliable mapping to Sentinel CPU/memory/latency fields is supplied.",
+      "dataset": "Server Machine Dataset (SMD)",
+      "download_status": "not_downloaded",
+      "license": "MIT in ServerMachineDataset/LICENSE",
+      "source_url": "https://github.com/NetManAIOps/OmniAnomaly/tree/master/ServerMachineDataset"
+    },
+    {
+      "assessment": "KPI-oriented data does not provide verified CPU/memory feature semantics; public archives are about 16 MB each and were not needed for the mapped CPU benchmark.",
+      "dataset": "AIOps 2018 KPI-Anomaly-Detection",
+      "download_status": "not_downloaded",
+      "license": "Repository LICENSE is MIT; separate dataset/competition terms were not verified.",
+      "source_url": "https://github.com/NetManAIOps/KPI-Anomaly-Detection/tree/master/Finals_dataset"
+    }
+  ],
+  "source": "Numenta Anomaly Benchmark (NAB), pinned repository commit",
+  "starter_files": {
+    "evaluation_labeled.csv": {
+      "status": "absent"
+    },
+    "normal_training.csv": {
+      "status": "absent"
+    },
+    "sample_application_logs.csv": {
+      "status": "absent"
+    }
+  }
+}

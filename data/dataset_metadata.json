@@ -1,0 +1,57 @@
+{
+  "dataset": "Numenta Anomaly Benchmark (NAB) v1.1",
+  "datasets": [
+    {
+      "description": "AWS EC2 CPU utilization, sampled at five-minute intervals.",
+      "id": "nab_aws_ec2_cpu_5f5533",
+      "mapping": "value is CPU utilization percent and maps to cpu_percent.",
+      "original_url": "https://raw.githubusercontent.com/numenta/NAB/ea702d75cc2258d9d7dd35ca8e5e2539d71f3140/data/realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv",
+      "relative_path": "data/realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv",
+      "sha256": "01613e6f632d067f11a5dfd40a188b0789752b388d9bc77a398bd06333878a76",
+      "size_bytes": 119229,
+      "use": "primary_model_train_and_evaluation"
+    },
+    {
+      "description": "AWS EC2 network bytes received per observation interval.",
+      "id": "nab_aws_ec2_network_in_5abac7",
+      "mapping": "value is network ingress bytes per interval; no Sentinel feature has the same units.",
+      "original_url": "https://raw.githubusercontent.com/numenta/NAB/ea702d75cc2258d9d7dd35ca8e5e2539d71f3140/data/realAWSCloudwatch/ec2_network_in_5abac7.csv",
+      "relative_path": "data/realAWSCloudwatch/ec2_network_in_5abac7.csv",
+      "sha256": "c27ef93f582af63bf42e80d804764cbe64ae987620f3cfab5477d6ebb3c6157e",
+      "size_bytes": 120827,
+      "use": "inspection_only"
+    },
+    {
+      "description": "AWS ELB request count per observation interval.",
+      "id": "nab_aws_elb_request_count_8c0756",
+      "mapping": "value is requests per interval, not requests_per_second; kept as a separate series.",
+      "original_url": "https://raw.githubusercontent.com/numenta/NAB/ea702d75cc2258d9d7dd35ca8e5e2539d71f3140/data/realAWSCloudwatch/elb_request_count_8c0756.csv",
+      "relative_path": "data/realAWSCloudwatch/elb_request_count_8c0756.csv",
+      "sha256": "74c26574a01ca9fb89dddb5021e2e13c3a93eb25dc640438a9acb1ceb00f1021",
+      "size_bytes": 101052,
+      "use": "inspection_only"
+    }
+  ],
+  "downloaded_at_utc": "2026-12-05T11:11:48.166649+00:00",
+  "labels": {
+    "meaning": "Combined labeled anomaly windows; timestamps in each inclusive interval are anomalous.",
+    "original_url": "https://raw.githubusercontent.com/numenta/NAB/ea702d75cc2258d9d7dd35ca8e5e2539d71f3140/labels/combined_windows.json",
+    "sha256": "1e1fbc4601321aad8d0f8b3784c8134299379f68f6c1f7777565f8ffd57ab6b1",
+    "size_bytes": 15359
+  },
+  "license": "MIT License (repository LICENSE.txt; retain attribution)",
+  "license_file": {
+    "path": "raw/nab/LICENSE.txt",
+    "sha256": "0a0b4d0b10cb1f7ed9ab2993ef93defc03447e6eba9daca1315dd32dae4877e3",
+    "size_bytes": 1056
+  },
+  "license_url": "https://raw.githubusercontent.com/numenta/NAB/ea702d75cc2258d9d7dd35ca8e5e2539d71f3140/LICENSE.txt",
+  "limitations": [
+    "The selected CloudWatch files are separate univariate series, not aligned multivariate records.",
+    "Only the CPU utilization file is used to train and evaluate the runtime CPU model.",
+    "NAB anomaly windows are benchmark labels, not ground-truth IT incident root causes.",
+    "The model has no direct training evidence for memory, latency, HTTP errors, or container restarts."
+  ],
+  "repository": "https://github.com/numenta/NAB",
+  "repository_commit": "ea702d75cc2258d9d7dd35ca8e5e2539d71f3140"
+}

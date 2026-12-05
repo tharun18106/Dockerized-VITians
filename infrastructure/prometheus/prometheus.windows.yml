@@ -1,0 +1,26 @@
+global:
+  scrape_interval: 10s
+  evaluation_interval: 10s
+
+scrape_configs:
+  - job_name: sentinel-control-api
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["127.0.0.1:8000"]
+
+  - job_name: order-api
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["127.0.0.1:8001"]
+        labels:
+          service_id: order-api
+          host_id: local-windows-dev
+          scope: service
+
+  - job_name: sentinel-system-exporter
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["127.0.0.1:9101"]
+        labels:
+          service_id: sentinel-host
+          host_id: local-windows-dev

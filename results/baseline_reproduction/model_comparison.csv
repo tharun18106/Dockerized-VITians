@@ -1,0 +1,5 @@
+model,status,reason,precision,recall,f1_score,false_positive_rate
+IsolationForest,evaluated,Unsupervised; trained on normal-only chronological training segment,0.07926023778071334,0.29850746268656714,0.12526096033402923,0.6907829534192269
+RandomForest,not_run,Not trained: one annotated univariate series does not support a leakage-safe machine-wise or independent-entity supervised split.,,,,
+LogisticRegression,not_run,Not trained: one annotated univariate series does not support a leakage-safe machine-wise or independent-entity supervised split.,,,,
+XGBoost,not_run,Not trained: one annotated univariate series does not support a leakage-safe machine-wise or independent-entity supervised split. XGBoost is also not a project dependency.,,,,

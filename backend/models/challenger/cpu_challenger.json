@@ -1,0 +1,47 @@
+{
+  "calibration_period": {
+    "end": "2014-02-22T23:57:00",
+    "rows": 403,
+    "start": "2014-02-21T14:27:00"
+  },
+  "created_at_utc": "2026-12-05T11:46:16.746386+00:00",
+  "deployment_eligible": false,
+  "deployment_reason": "Validation has zero anomaly labels, so recall/precision cannot be selected or verified; held-out benchmark has severe temporal distribution shift.",
+  "feature_group": "robust",
+  "feature_names": [
+    "cpu_robust_zscore_20"
+  ],
+  "lower_hysteresis_threshold": 2.063941113490362,
+  "model_id": "robust_rolling_median_mad__window20",
+  "model_name": "RobustRollingMedianMAD",
+  "model_settings": {
+    "scale": 0.6745,
+    "score": "absolute robust z-score",
+    "window": 20
+  },
+  "persistence": {
+    "activation": "2 of last 3 scores above upper threshold",
+    "resolution": "3 consecutive scores below lower threshold"
+  },
+  "random_state": 17,
+  "scikit_learn_version": "1.6.0",
+  "selected_profile": "conservative",
+  "selected_threshold": 3.0865605117565833,
+  "threshold_profiles": {
+    "balanced": 2.4965425330813003,
+    "conservative": 3.0865605117565833,
+    "sensitive": 2.063941113490362
+  },
+  "training_period": {
+    "end": "2014-02-21T14:22:00",
+    "fit_rows": 1996,
+    "rows": 2016,
+    "start": "2014-02-14T14:27:00"
+  },
+  "training_policy": "chronological first 50%; unsupervised candidates fit only normal labeled observations; RandomForest uses first-50% labels",
+  "validation_period": {
+    "end": "2014-02-24T09:32:00",
+    "rows": 403,
+    "start": "2014-02-23T00:02:00"
+  }
+}

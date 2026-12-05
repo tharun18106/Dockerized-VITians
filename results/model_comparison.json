@@ -1,0 +1,2972 @@
+{
+  "candidate_count": 23,
+  "candidates": [
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 5,
+      "feature_group": "basic",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10"
+      ],
+      "id": "isolation_forest__basic__trees100__contamination0.01",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": -0.02968971910942164,
+          "threshold": -0.019180489980796245,
+          "validation": {
+            "accuracy": 0.9925558312655087,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 3,
+              "true_negative": 400,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.007444168734491315,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": -0.02968971910942164,
+          "threshold": 0.004094676846356893,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": -0.02968971910942164,
+          "threshold": -0.02968971910942164,
+          "validation": {
+            "accuracy": 0.9330024813895782,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 27,
+              "true_negative": 376,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.06699751861042183,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.01,
+        "n_estimators": 100
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 5,
+      "feature_group": "basic",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10"
+      ],
+      "id": "isolation_forest__basic__trees100__contamination0.05",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": -0.0010299768812124244,
+          "threshold": 0.009479252247412973,
+          "validation": {
+            "accuracy": 0.9925558312655087,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 3,
+              "true_negative": 400,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.007444168734491315,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": -0.0010299768812124244,
+          "threshold": 0.03275441907456611,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": -0.0010299768812124244,
+          "threshold": -0.0010299768812124244,
+          "validation": {
+            "accuracy": 0.9330024813895782,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 27,
+              "true_negative": 376,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.06699751861042183,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.05,
+        "n_estimators": 100
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 5,
+      "feature_group": "basic",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10"
+      ],
+      "id": "isolation_forest__basic__trees100__contamination0.1",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": 0.011085125133320273,
+          "threshold": 0.02159435426194567,
+          "validation": {
+            "accuracy": 0.9925558312655087,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 3,
+              "true_negative": 400,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.007444168734491315,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": 0.011085125133320273,
+          "threshold": 0.04486952108909881,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": 0.011085125133320273,
+          "threshold": 0.011085125133320273,
+          "validation": {
+            "accuracy": 0.9330024813895782,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 27,
+              "true_negative": 376,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.06699751861042183,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.1,
+        "n_estimators": 100
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 5,
+      "feature_group": "basic",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10"
+      ],
+      "id": "isolation_forest__basic__trees300__contamination0.01",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": -0.028006926391358267,
+          "threshold": -0.01567772925678157,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": -0.028006926391358267,
+          "threshold": 0.005274415492834583,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": -0.028006926391358267,
+          "threshold": -0.028006926391358267,
+          "validation": {
+            "accuracy": 0.9429280397022333,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 23,
+              "true_negative": 380,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.05707196029776675,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.01,
+        "n_estimators": 300
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 5,
+      "feature_group": "basic",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10"
+      ],
+      "id": "isolation_forest__basic__trees300__contamination0.05",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": -0.0026561597647691837,
+          "threshold": 0.009673037369807513,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": -0.0026561597647691837,
+          "threshold": 0.030625182119423666,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": -0.0026561597647691837,
+          "threshold": -0.0026561597647691837,
+          "validation": {
+            "accuracy": 0.9429280397022333,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 23,
+              "true_negative": 380,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.05707196029776675,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.05,
+        "n_estimators": 300
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 5,
+      "feature_group": "basic",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10"
+      ],
+      "id": "isolation_forest__basic__trees300__contamination0.1",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": 0.011456352100831846,
+          "threshold": 0.023785549235408543,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": 0.011456352100831846,
+          "threshold": 0.044737693985024696,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": 0.011456352100831846,
+          "threshold": 0.011456352100831846,
+          "validation": {
+            "accuracy": 0.9429280397022333,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 23,
+              "true_negative": 380,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.05707196029776675,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.1,
+        "n_estimators": 300
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 26,
+      "feature_group": "basic_statistical",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60"
+      ],
+      "id": "isolation_forest__basic_statistical__trees100__contamination0.01",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": -0.03728894319991394,
+          "threshold": -0.02508065266977899,
+          "validation": {
+            "accuracy": 0.9602977667493796,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 16,
+              "true_negative": 387,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.03970223325062035,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": -0.03728894319991394,
+          "threshold": 0.014157334953514011,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": -0.03728894319991394,
+          "threshold": -0.03728894319991394,
+          "validation": {
+            "accuracy": 0.9205955334987593,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 32,
+              "true_negative": 371,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0794044665012407,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.01,
+        "n_estimators": 100
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 26,
+      "feature_group": "basic_statistical",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60"
+      ],
+      "id": "isolation_forest__basic_statistical__trees100__contamination0.05",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": 0.00021806348315112078,
+          "threshold": 0.012426354013286067,
+          "validation": {
+            "accuracy": 0.9602977667493796,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 16,
+              "true_negative": 387,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.03970223325062035,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": 0.00021806348315112078,
+          "threshold": 0.05166434163657907,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": 0.00021806348315112078,
+          "threshold": 0.00021806348315112078,
+          "validation": {
+            "accuracy": 0.9205955334987593,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 32,
+              "true_negative": 371,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0794044665012407,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.05,
+        "n_estimators": 100
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 26,
+      "feature_group": "basic_statistical",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60"
+      ],
+      "id": "isolation_forest__basic_statistical__trees100__contamination0.1",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": 0.017698095576857975,
+          "threshold": 0.02990638610699292,
+          "validation": {
+            "accuracy": 0.9602977667493796,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 16,
+              "true_negative": 387,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.03970223325062035,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": 0.017698095576857975,
+          "threshold": 0.06914437373028592,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": 0.017698095576857975,
+          "threshold": 0.017698095576857975,
+          "validation": {
+            "accuracy": 0.9205955334987593,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 32,
+              "true_negative": 371,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0794044665012407,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.1,
+        "n_estimators": 100
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 26,
+      "feature_group": "basic_statistical",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60"
+      ],
+      "id": "isolation_forest__basic_statistical__trees300__contamination0.01",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": -0.034362649485113694,
+          "threshold": -0.022639737065487053,
+          "validation": {
+            "accuracy": 0.9727047146401985,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 11,
+              "true_negative": 392,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.02729528535980149,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": -0.034362649485113694,
+          "threshold": 0.022417026323832356,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": -0.034362649485113694,
+          "threshold": -0.034362649485113694,
+          "validation": {
+            "accuracy": 0.9454094292803971,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 22,
+              "true_negative": 381,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.05459057071960298,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.01,
+        "n_estimators": 300
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 26,
+      "feature_group": "basic_statistical",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60"
+      ],
+      "id": "isolation_forest__basic_statistical__trees300__contamination0.05",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": 0.003809325812919817,
+          "threshold": 0.015532238232546458,
+          "validation": {
+            "accuracy": 0.9727047146401985,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 11,
+              "true_negative": 392,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.02729528535980149,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": 0.003809325812919817,
+          "threshold": 0.06058900162186587,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": 0.003809325812919817,
+          "threshold": 0.003809325812919817,
+          "validation": {
+            "accuracy": 0.9454094292803971,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 22,
+              "true_negative": 381,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.05459057071960298,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.05,
+        "n_estimators": 300
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 26,
+      "feature_group": "basic_statistical",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60"
+      ],
+      "id": "isolation_forest__basic_statistical__trees300__contamination0.1",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": 0.021966682250973424,
+          "threshold": 0.033689594670600065,
+          "validation": {
+            "accuracy": 0.9727047146401985,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 11,
+              "true_negative": 392,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.02729528535980149,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": 0.021966682250973424,
+          "threshold": 0.07874635805991947,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": 0.021966682250973424,
+          "threshold": 0.021966682250973424,
+          "validation": {
+            "accuracy": 0.9454094292803971,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 22,
+              "true_negative": 381,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.05459057071960298,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.1,
+        "n_estimators": 300
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 39,
+      "feature_group": "all",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60",
+        "cpu_change_1",
+        "cpu_abs_change_1",
+        "cpu_rate_change_1",
+        "cpu_short_trend",
+        "cpu_long_trend",
+        "cpu_ema_20",
+        "cpu_deviation_from_mean_20",
+        "cpu_deviation_from_baseline",
+        "cpu_robust_zscore_20",
+        "cpu_consecutive_increases",
+        "cpu_consecutive_decreases",
+        "cpu_spike_indicator",
+        "cpu_persistent_high_indicator"
+      ],
+      "id": "isolation_forest__all__trees100__contamination0.01",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": -0.04828132343212432,
+          "threshold": -0.03341087133293663,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": -0.04828132343212432,
+          "threshold": 0.0034750541011409064,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": -0.04828132343212432,
+          "threshold": -0.04828132343212432,
+          "validation": {
+            "accuracy": 0.967741935483871,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 13,
+              "true_negative": 390,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.03225806451612903,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.01,
+        "n_estimators": 100
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 39,
+      "feature_group": "all",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60",
+        "cpu_change_1",
+        "cpu_abs_change_1",
+        "cpu_rate_change_1",
+        "cpu_short_trend",
+        "cpu_long_trend",
+        "cpu_ema_20",
+        "cpu_deviation_from_mean_20",
+        "cpu_deviation_from_baseline",
+        "cpu_robust_zscore_20",
+        "cpu_consecutive_increases",
+        "cpu_consecutive_decreases",
+        "cpu_spike_indicator",
+        "cpu_persistent_high_indicator"
+      ],
+      "id": "isolation_forest__all__trees100__contamination0.05",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": -0.007671914460552931,
+          "threshold": 0.007198537638634761,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": -0.007671914460552931,
+          "threshold": 0.0440844630727123,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": -0.007671914460552931,
+          "threshold": -0.007671914460552931,
+          "validation": {
+            "accuracy": 0.967741935483871,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 13,
+              "true_negative": 390,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.03225806451612903,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.05,
+        "n_estimators": 100
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 39,
+      "feature_group": "all",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60",
+        "cpu_change_1",
+        "cpu_abs_change_1",
+        "cpu_rate_change_1",
+        "cpu_short_trend",
+        "cpu_long_trend",
+        "cpu_ema_20",
+        "cpu_deviation_from_mean_20",
+        "cpu_deviation_from_baseline",
+        "cpu_robust_zscore_20",
+        "cpu_consecutive_increases",
+        "cpu_consecutive_decreases",
+        "cpu_spike_indicator",
+        "cpu_persistent_high_indicator"
+      ],
+      "id": "isolation_forest__all__trees100__contamination0.1",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": 0.008905384348738221,
+          "threshold": 0.023775836447925913,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": 0.008905384348738221,
+          "threshold": 0.06066176188200345,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": 0.008905384348738221,
+          "threshold": 0.008905384348738221,
+          "validation": {
+            "accuracy": 0.967741935483871,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 13,
+              "true_negative": 390,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.03225806451612903,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.1,
+        "n_estimators": 100
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 39,
+      "feature_group": "all",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60",
+        "cpu_change_1",
+        "cpu_abs_change_1",
+        "cpu_rate_change_1",
+        "cpu_short_trend",
+        "cpu_long_trend",
+        "cpu_ema_20",
+        "cpu_deviation_from_mean_20",
+        "cpu_deviation_from_baseline",
+        "cpu_robust_zscore_20",
+        "cpu_consecutive_increases",
+        "cpu_consecutive_decreases",
+        "cpu_spike_indicator",
+        "cpu_persistent_high_indicator"
+      ],
+      "id": "isolation_forest__all__trees300__contamination0.01",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": -0.033662124782815384,
+          "threshold": -0.02047258316664813,
+          "validation": {
+            "accuracy": 0.9925558312655087,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 3,
+              "true_negative": 400,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.007444168734491315,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": -0.033662124782815384,
+          "threshold": 0.02274395054395073,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": -0.033662124782815384,
+          "threshold": -0.033662124782815384,
+          "validation": {
+            "accuracy": 0.9776674937965261,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 9,
+              "true_negative": 394,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.022332506203473945,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.01,
+        "n_estimators": 300
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 39,
+      "feature_group": "all",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60",
+        "cpu_change_1",
+        "cpu_abs_change_1",
+        "cpu_rate_change_1",
+        "cpu_short_trend",
+        "cpu_long_trend",
+        "cpu_ema_20",
+        "cpu_deviation_from_mean_20",
+        "cpu_deviation_from_baseline",
+        "cpu_robust_zscore_20",
+        "cpu_consecutive_increases",
+        "cpu_consecutive_decreases",
+        "cpu_spike_indicator",
+        "cpu_persistent_high_indicator"
+      ],
+      "id": "isolation_forest__all__trees300__contamination0.05",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": -0.0005920457504143828,
+          "threshold": 0.012597495865752872,
+          "validation": {
+            "accuracy": 0.9925558312655087,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 3,
+              "true_negative": 400,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.007444168734491315,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": -0.0005920457504143828,
+          "threshold": 0.05581402957635173,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": -0.0005920457504143828,
+          "threshold": -0.0005920457504143828,
+          "validation": {
+            "accuracy": 0.9776674937965261,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 9,
+              "true_negative": 394,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.022332506203473945,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.05,
+        "n_estimators": 300
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "IsolationForest",
+      "calibration_rows": 403,
+      "feature_count": 39,
+      "feature_group": "all",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60",
+        "cpu_change_1",
+        "cpu_abs_change_1",
+        "cpu_rate_change_1",
+        "cpu_short_trend",
+        "cpu_long_trend",
+        "cpu_ema_20",
+        "cpu_deviation_from_mean_20",
+        "cpu_deviation_from_baseline",
+        "cpu_robust_zscore_20",
+        "cpu_consecutive_increases",
+        "cpu_consecutive_decreases",
+        "cpu_spike_indicator",
+        "cpu_persistent_high_indicator"
+      ],
+      "id": "isolation_forest__all__trees300__contamination0.1",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": 0.014626032552255808,
+          "threshold": 0.027815574168423063,
+          "validation": {
+            "accuracy": 0.9925558312655087,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 3,
+              "true_negative": 400,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.007444168734491315,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": 0.014626032552255808,
+          "threshold": 0.07103210787902192,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": 0.014626032552255808,
+          "threshold": 0.014626032552255808,
+          "validation": {
+            "accuracy": 0.9776674937965261,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 9,
+              "true_negative": 394,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.022332506203473945,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.1,
+        "n_estimators": 300
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "LocalOutlierFactor",
+      "calibration_rows": 403,
+      "feature_count": 26,
+      "feature_group": "basic_statistical",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60"
+      ],
+      "id": "local_outlier_factor__basic_statistical__neighbors15",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": -0.09676971616303143,
+          "threshold": -0.050562176529963976,
+          "validation": {
+            "accuracy": 0.8337468982630273,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 67,
+              "true_negative": 336,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.1662531017369727,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": -0.09676971616303143,
+          "threshold": 0.15079953734502105,
+          "validation": {
+            "accuracy": 0.8486352357320099,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 61,
+              "true_negative": 342,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.1513647642679901,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": -0.09676971616303143,
+          "threshold": -0.09676971616303143,
+          "validation": {
+            "accuracy": 0.8014888337468983,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 80,
+              "true_negative": 323,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.19851116625310175,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.05,
+        "n_neighbors": 15,
+        "novelty": true
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "LocalOutlierFactor",
+      "calibration_rows": 403,
+      "feature_count": 26,
+      "feature_group": "basic_statistical",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60"
+      ],
+      "id": "local_outlier_factor__basic_statistical__neighbors35",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": -0.06893303451702582,
+          "threshold": -0.011680649098622098,
+          "validation": {
+            "accuracy": 0.8411910669975186,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 64,
+              "true_negative": 339,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.1588089330024814,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": -0.06893303451702582,
+          "threshold": 0.07942928147383843,
+          "validation": {
+            "accuracy": 0.8486352357320099,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 61,
+              "true_negative": 342,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.1513647642679901,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": -0.06893303451702582,
+          "threshold": -0.06893303451702582,
+          "validation": {
+            "accuracy": 0.8114143920595533,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 76,
+              "true_negative": 327,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.18858560794044665,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "contamination": 0.05,
+        "n_neighbors": 35,
+        "novelty": true
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "RandomForest",
+      "calibration_rows": 403,
+      "feature_count": 5,
+      "feature_group": "basic",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10"
+      ],
+      "id": "random_forest__basic__depth6",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": 0.44472141541036264,
+          "threshold": 0.4724813253806132,
+          "validation": {
+            "accuracy": 0.9925558312655087,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 3,
+              "true_negative": 400,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.007444168734491315,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": 0.44472141541036264,
+          "threshold": 0.4985695236144384,
+          "validation": {
+            "accuracy": 0.9925558312655087,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 3,
+              "true_negative": 400,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.007444168734491315,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": 0.44472141541036264,
+          "threshold": 0.44472141541036264,
+          "validation": {
+            "accuracy": 0.9602977667493796,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 16,
+              "true_negative": 387,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.03970223325062035,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "class_weight": "balanced_subsample",
+        "max_depth": 6,
+        "n_estimators": 200
+      },
+      "uses_labels_for_fit": true,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "RandomForest",
+      "calibration_rows": 403,
+      "feature_count": 39,
+      "feature_group": "all",
+      "features": [
+        "cpu_current",
+        "cpu_lag_1",
+        "cpu_lag_3",
+        "cpu_lag_5",
+        "cpu_lag_10",
+        "cpu_mean_5",
+        "cpu_std_5",
+        "cpu_min_5",
+        "cpu_max_5",
+        "cpu_median_5",
+        "cpu_range_5",
+        "cpu_zscore_5",
+        "cpu_mean_20",
+        "cpu_std_20",
+        "cpu_min_20",
+        "cpu_max_20",
+        "cpu_median_20",
+        "cpu_range_20",
+        "cpu_zscore_20",
+        "cpu_mean_60",
+        "cpu_std_60",
+        "cpu_min_60",
+        "cpu_max_60",
+        "cpu_median_60",
+        "cpu_range_60",
+        "cpu_zscore_60",
+        "cpu_change_1",
+        "cpu_abs_change_1",
+        "cpu_rate_change_1",
+        "cpu_short_trend",
+        "cpu_long_trend",
+        "cpu_ema_20",
+        "cpu_deviation_from_mean_20",
+        "cpu_deviation_from_baseline",
+        "cpu_robust_zscore_20",
+        "cpu_consecutive_increases",
+        "cpu_consecutive_decreases",
+        "cpu_spike_indicator",
+        "cpu_persistent_high_indicator"
+      ],
+      "id": "random_forest__all__depth6",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.06451612903225806,
+          "lower_hysteresis_threshold": 0.007415338931637496,
+          "threshold": 0.01,
+          "validation": {
+            "accuracy": 0.9305210918114144,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 28,
+              "true_negative": 375,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.06947890818858561,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01488833746898263,
+          "lower_hysteresis_threshold": 0.007415338931637496,
+          "threshold": 0.01798835334662575,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.1687344913151365,
+          "lower_hysteresis_threshold": 0.007415338931637496,
+          "threshold": 0.007415338931637496,
+          "validation": {
+            "accuracy": 0.8461538461538461,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 62,
+              "true_negative": 341,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.15384615384615385,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "class_weight": "balanced_subsample",
+        "max_depth": 6,
+        "n_estimators": 200
+      },
+      "uses_labels_for_fit": true,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    },
+    {
+      "algorithm": "RobustRollingMedianMAD",
+      "calibration_rows": 403,
+      "feature_count": 1,
+      "feature_group": "robust",
+      "features": [
+        "cpu_robust_zscore_20"
+      ],
+      "id": "robust_rolling_median_mad__window20",
+      "profiles": {
+        "balanced": {
+          "calibration_false_positive_rate": 0.052109181141439205,
+          "lower_hysteresis_threshold": 2.063941113490362,
+          "threshold": 2.4965425330813003,
+          "validation": {
+            "accuracy": 0.9925558312655087,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 3,
+              "true_negative": 400,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.007444168734491315,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "conservative": {
+          "calibration_false_positive_rate": 0.01240694789081886,
+          "lower_hysteresis_threshold": 2.063941113490362,
+          "threshold": 3.0865605117565833,
+          "validation": {
+            "accuracy": 1.0,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 0,
+              "true_negative": 403,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.0,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        },
+        "sensitive": {
+          "calibration_false_positive_rate": 0.10173697270471464,
+          "lower_hysteresis_threshold": 2.063941113490362,
+          "threshold": 2.063941113490362,
+          "validation": {
+            "accuracy": 0.9627791563275434,
+            "anomaly": 0,
+            "confusion_matrix": {
+              "false_negative": 0,
+              "false_positive": 15,
+              "true_negative": 388,
+              "true_positive": 0
+            },
+            "f1_score": null,
+            "false_negative_rate": null,
+            "false_positive_rate": 0.03722084367245657,
+            "normal": 403,
+            "precision": 0.0,
+            "recall": null,
+            "rows": 403
+          }
+        }
+      },
+      "settings": {
+        "scale": 0.6745,
+        "score": "absolute robust z-score",
+        "window": 20
+      },
+      "uses_labels_for_fit": false,
+      "validation_labels": {
+        "anomaly": 0,
+        "normal": 403
+      },
+      "validation_rows": 403
+    }
+  ],
+  "dataset": "NAB v1.1 realAWSCloudwatch/ec2_cpu_utilization_5f5533.csv",
+  "final_test_comparison": {
+    "isolation_forest__all__trees100__contamination0.01": {
+      "accuracy": 0.07603305785123966,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 117,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 84
+      },
+      "f1_score": 0.13063763608087092,
+      "false_negative_rate": 0.582089552238806,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.07741935483870968,
+      "recall": 0.417910447761194,
+      "rows": 1210
+    },
+    "isolation_forest__all__trees100__contamination0.05": {
+      "accuracy": 0.07603305785123966,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 117,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 84
+      },
+      "f1_score": 0.13063763608087092,
+      "false_negative_rate": 0.582089552238806,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.07741935483870968,
+      "recall": 0.417910447761194,
+      "rows": 1210
+    },
+    "isolation_forest__all__trees100__contamination0.1": {
+      "accuracy": 0.07603305785123966,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 117,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 84
+      },
+      "f1_score": 0.13063763608087092,
+      "false_negative_rate": 0.582089552238806,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.07741935483870968,
+      "recall": 0.417910447761194,
+      "rows": 1210
+    },
+    "isolation_forest__all__trees300__contamination0.01": {
+      "accuracy": 0.06776859504132231,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 127,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 74
+      },
+      "f1_score": 0.11598746081504702,
+      "false_negative_rate": 0.6318407960199005,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.06883720930232558,
+      "recall": 0.3681592039800995,
+      "rows": 1210
+    },
+    "isolation_forest__all__trees300__contamination0.05": {
+      "accuracy": 0.06776859504132231,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 127,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 74
+      },
+      "f1_score": 0.11598746081504702,
+      "false_negative_rate": 0.6318407960199005,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.06883720930232558,
+      "recall": 0.3681592039800995,
+      "rows": 1210
+    },
+    "isolation_forest__all__trees300__contamination0.1": {
+      "accuracy": 0.06776859504132231,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 127,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 74
+      },
+      "f1_score": 0.11598746081504702,
+      "false_negative_rate": 0.6318407960199005,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.06883720930232558,
+      "recall": 0.3681592039800995,
+      "rows": 1210
+    },
+    "isolation_forest__basic__trees100__contamination0.01": {
+      "accuracy": 0.09008264462809917,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 100,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 101
+      },
+      "f1_score": 0.15502686108979277,
+      "false_negative_rate": 0.4975124378109453,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.09165154264972777,
+      "recall": 0.5024875621890548,
+      "rows": 1210
+    },
+    "isolation_forest__basic__trees100__contamination0.05": {
+      "accuracy": 0.09008264462809917,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 100,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 101
+      },
+      "f1_score": 0.15502686108979277,
+      "false_negative_rate": 0.4975124378109453,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.09165154264972777,
+      "recall": 0.5024875621890548,
+      "rows": 1210
+    },
+    "isolation_forest__basic__trees100__contamination0.1": {
+      "accuracy": 0.09008264462809917,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 100,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 101
+      },
+      "f1_score": 0.15502686108979277,
+      "false_negative_rate": 0.4975124378109453,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.09165154264972777,
+      "recall": 0.5024875621890548,
+      "rows": 1210
+    },
+    "isolation_forest__basic__trees300__contamination0.01": {
+      "accuracy": 0.09008264462809917,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 100,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 101
+      },
+      "f1_score": 0.15502686108979277,
+      "false_negative_rate": 0.4975124378109453,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.09165154264972777,
+      "recall": 0.5024875621890548,
+      "rows": 1210
+    },
+    "isolation_forest__basic__trees300__contamination0.05": {
+      "accuracy": 0.09008264462809917,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 100,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 101
+      },
+      "f1_score": 0.15502686108979277,
+      "false_negative_rate": 0.4975124378109453,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.09165154264972777,
+      "recall": 0.5024875621890548,
+      "rows": 1210
+    },
+    "isolation_forest__basic__trees300__contamination0.1": {
+      "accuracy": 0.09008264462809917,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 100,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 101
+      },
+      "f1_score": 0.15502686108979277,
+      "false_negative_rate": 0.4975124378109453,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.09165154264972777,
+      "recall": 0.5024875621890548,
+      "rows": 1210
+    },
+    "isolation_forest__basic_statistical__trees100__contamination0.01": {
+      "accuracy": 0.06776859504132231,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 127,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 74
+      },
+      "f1_score": 0.11598746081504702,
+      "false_negative_rate": 0.6318407960199005,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.06883720930232558,
+      "recall": 0.3681592039800995,
+      "rows": 1210
+    },
+    "isolation_forest__basic_statistical__trees100__contamination0.05": {
+      "accuracy": 0.06776859504132231,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 127,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 74
+      },
+      "f1_score": 0.11598746081504702,
+      "false_negative_rate": 0.6318407960199005,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.06883720930232558,
+      "recall": 0.3681592039800995,
+      "rows": 1210
+    },
+    "isolation_forest__basic_statistical__trees100__contamination0.1": {
+      "accuracy": 0.06776859504132231,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 127,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 74
+      },
+      "f1_score": 0.11598746081504702,
+      "false_negative_rate": 0.6318407960199005,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.06883720930232558,
+      "recall": 0.3681592039800995,
+      "rows": 1210
+    },
+    "isolation_forest__basic_statistical__trees300__contamination0.01": {
+      "accuracy": 0.07520661157024794,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 118,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 83
+      },
+      "f1_score": 0.12918287937743192,
+      "false_negative_rate": 0.5870646766169154,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.07656826568265683,
+      "recall": 0.4129353233830846,
+      "rows": 1210
+    },
+    "isolation_forest__basic_statistical__trees300__contamination0.05": {
+      "accuracy": 0.07520661157024794,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 118,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 83
+      },
+      "f1_score": 0.12918287937743192,
+      "false_negative_rate": 0.5870646766169154,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.07656826568265683,
+      "recall": 0.4129353233830846,
+      "rows": 1210
+    },
+    "isolation_forest__basic_statistical__trees300__contamination0.1": {
+      "accuracy": 0.07520661157024794,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 118,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 83
+      },
+      "f1_score": 0.12918287937743192,
+      "false_negative_rate": 0.5870646766169154,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.07656826568265683,
+      "recall": 0.4129353233830846,
+      "rows": 1210
+    },
+    "local_outlier_factor__basic_statistical__neighbors15": {
+      "accuracy": 0.10826446280991736,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 78,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 123
+      },
+      "f1_score": 0.18566037735849056,
+      "false_negative_rate": 0.3880597014925373,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.1094306049822064,
+      "recall": 0.6119402985074627,
+      "rows": 1210
+    },
+    "local_outlier_factor__basic_statistical__neighbors35": {
+      "accuracy": 0.10413223140495868,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 83,
+        "false_positive": 1001,
+        "true_negative": 8,
+        "true_positive": 118
+      },
+      "f1_score": 0.1787878787878788,
+      "false_negative_rate": 0.4129353233830846,
+      "false_positive_rate": 0.9920713577799801,
+      "normal": 1009,
+      "precision": 0.10545129579982127,
+      "recall": 0.5870646766169154,
+      "rows": 1210
+    },
+    "random_forest__all__depth6": {
+      "accuracy": 0.9082644628099174,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 109,
+        "false_positive": 2,
+        "true_negative": 1007,
+        "true_positive": 92
+      },
+      "f1_score": 0.6237288135593221,
+      "false_negative_rate": 0.5422885572139303,
+      "false_positive_rate": 0.0019821605550049554,
+      "normal": 1009,
+      "precision": 0.9787234042553191,
+      "recall": 0.4577114427860697,
+      "rows": 1210
+    },
+    "random_forest__basic__depth6": {
+      "accuracy": 0.8338842975206612,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 201,
+        "false_positive": 0,
+        "true_negative": 1009,
+        "true_positive": 0
+      },
+      "f1_score": 0.0,
+      "false_negative_rate": 1.0,
+      "false_positive_rate": 0.0,
+      "normal": 1009,
+      "precision": 0.0,
+      "recall": 0.0,
+      "rows": 1210
+    },
+    "robust_rolling_median_mad__window20": {
+      "accuracy": 0.7586776859504132,
+      "anomaly": 201,
+      "confusion_matrix": {
+        "false_negative": 197,
+        "false_positive": 95,
+        "true_negative": 914,
+        "true_positive": 4
+      },
+      "f1_score": 0.02666666666666667,
+      "false_negative_rate": 0.9800995024875622,
+      "false_positive_rate": 0.09415262636273539,
+      "normal": 1009,
+      "precision": 0.04040404040404041,
+      "recall": 0.01990049751243781,
+      "rows": 1210
+    }
+  },
+  "final_test_metrics": {
+    "accuracy": 0.7586776859504132,
+    "anomaly": 201,
+    "anomaly_episodes": 1,
+    "confusion_matrix": {
+      "false_negative": 197,
+      "false_positive": 95,
+      "true_negative": 914,
+      "true_positive": 4
+    },
+    "f1_score": 0.02666666666666667,
+    "false_negative_rate": 0.9800995024875622,
+    "false_positive_rate": 0.09415262636273539,
+    "normal": 1009,
+    "period_end": "2014-02-28T14:22:00",
+    "period_start": "2014-02-24T09:37:00",
+    "precision": 0.04040404040404041,
+    "recall": 0.01990049751243781,
+    "rows": 1210,
+    "rows_scored": 1210,
+    "severity_counts": {
+      "HIGH": 0,
+      "LOW": 157,
+      "MEDIUM": 99,
+      "NORMAL": 954
+    }
+  },
+  "selected_candidate": "robust_rolling_median_mad__window20",
+  "selected_validation": {
+    "accuracy": 1.0,
+    "anomaly": 0,
+    "confusion_matrix": {
+      "false_negative": 0,
+      "false_positive": 0,
+      "true_negative": 403,
+      "true_positive": 0
+    },
+    "f1_score": null,
+    "false_negative_rate": null,
+    "false_positive_rate": 0.0,
+    "normal": 403,
+    "precision": 0.0,
+    "recall": null,
+    "rows": 403
+  },
+  "unavailable_models": {
+    "LogisticRegression": "Not trained; a linear class boundary is not a meaningful anomaly baseline on this single series and calibration/validation have no positive labels.",
+    "XGBoost": "Not installed; no dependency was added."
+  },
+  "validation_selection": "lowest later-validation conservative false-positive rate; ties prefer fewer features and Isolation Forest. No candidate can be selected on recall because validation contains no positive labels."
+}

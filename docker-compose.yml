@@ -1,20 +1,183 @@
 services:
-  backend:
-    build: ./backend
-    ports:
-      - "8000:8000"
-    env_file:
-      - .env
+  database:
+    image: postgres:16-alpine
+    container_name: sentinel-database
     environment:
-      - FRONTEND_URL=http://localhost:5173
+      POSTGRES_DB: sentinel
+      POSTGRES_USER: sentinel
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in the local .env file}
+    volumes:
+      - sentinel-postgres:/var/lib/postgresql/data
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sentinel -d sentinel"]
+      interval: 5s
+      timeout: 3s
+      retries: 12
+    networks:
+      - sentinel-net
+
+  order-api:
+    build: ./backend
+    container_name: sentinel-order-api
+    command: ["uvicorn", "order_api:app", "--host", "0.0.0.0", "--port", "8001"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://sentinel:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in the local .env file}@database:5432/sentinel
+      SENTINEL_HOST_ID: ${SENTINEL_ORDER_HOST_ID:-order-api-container}
+      SENTINEL_ENABLE_SIMULATION: ${SENTINEL_ENABLE_SIMULATION:-false}
+    depends_on:
+      database:
+        condition: service_healthy
+    cpus: 0.75
+    mem_limit: 384m
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/health', timeout=2)"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks:
+      - sentinel-net
+
+  docker-proxy:
+    profiles: ["recovery-test"]
+    image: tecnativa/docker-socket-proxy:0.3.0
+    restart: unless-stopped
+    environment:
+      CONTAINERS: 1
+      POST: 1
+      PING: 1
+      VERSION: 1
+      INFO: 1
+      IMAGES: 0
+      EXEC: 0
+      BUILD: 0
+      VOLUMES: 0
+      NETWORKS: 0
+      SWARM: 0
+      SECRETS: 0
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    expose:
+      - "2375"
+    networks:
+      - sentinel-net
+
+  sentinel-api:
+    build: ./backend
+    container_name: sentinel-control-api
+    command: ["uvicorn", "main:app", "--host", "0.0.0.0", "--port", "8000"]
+    environment:
+      DATABASE_URL: postgresql+psycopg://sentinel:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in the local .env file}@database:5432/sentinel
+      ORDER_API_URL: http://order-api:8001
+      PROMETHEUS_URL: http://prometheus:9090
+      FRONTEND_URL: http://frontend:80
+      SENTINEL_CORS_ORIGINS: ${SENTINEL_CORS_ORIGINS:-http://localhost:5173,http://127.0.0.1:5173}
+      SENTINEL_LOCAL_TEST_MODE: ${SENTINEL_LOCAL_TEST_MODE:-false}
+      AUTHORIZED_ORDER_CONTAINER: sentinel-order-api
+      DOCKER_HOST: tcp://docker-proxy:2375
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      ANOMALY_MIN_SAMPLES: ${ANOMALY_MIN_SAMPLES:-30}
+      ANOMALY_CONTAMINATION: ${ANOMALY_CONTAMINATION:-0.05}
+      SENTINEL_HOST_ID: ${SENTINEL_HOST_ID:-sentinel-container}
+      SENTINEL_PROMETHEUS_POLL_INTERVAL_SECONDS: ${SENTINEL_PROMETHEUS_POLL_INTERVAL_SECONDS:-30}
+      SENTINEL_PROMETHEUS_COLLECTION_INTERVAL_SECONDS: ${SENTINEL_PROMETHEUS_COLLECTION_INTERVAL_SECONDS:-30}
+      SENTINEL_OIDC_ISSUER: ${SENTINEL_OIDC_ISSUER:-}
+      SENTINEL_OIDC_AUDIENCE: ${SENTINEL_OIDC_AUDIENCE:-}
+      SENTINEL_OIDC_JWKS_URL: ${SENTINEL_OIDC_JWKS_URL:-}
+      SENTINEL_OIDC_ROLES_CLAIM: ${SENTINEL_OIDC_ROLES_CLAIM:-roles}
+      SENTINEL_OIDC_MAX_TOKEN_LIFETIME_SECONDS: ${SENTINEL_OIDC_MAX_TOKEN_LIFETIME_SECONDS:-3600}
+      SENTINEL_TELEMETRY_RETENTION_DAYS: ${SENTINEL_TELEMETRY_RETENTION_DAYS:-0}
+    depends_on:
+      database:
+        condition: service_healthy
+      order-api:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"
+    cpus: 1.0
+    mem_limit: 768m
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    networks:
+      - sentinel-net
+
+  system-exporter:
+    build: ./backend
+    container_name: sentinel-system-exporter
+    command: ["uvicorn", "system_exporter:app", "--host", "0.0.0.0", "--port", "9101"]
+    environment:
+      SENTINEL_HOST_ID: ${SENTINEL_HOST_ID:-sentinel-container}
+      SENTINEL_DISK_PATH: /
+    expose:
+      - "9101"
+    cpus: 0.25
+    mem_limit: 128m
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:9101/health', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    networks:
+      - sentinel-net
 
   frontend:
     build:
       context: ./frontend
       args:
         VITE_API_BASE_URL: http://localhost:8000
-    ports:
-      - "5173:80"
+    container_name: sentinel-frontend
     depends_on:
-      - backend
+      - sentinel-api
+    ports:
+      - "127.0.0.1:5173:80"
+    cpus: 0.5
+    mem_limit: 192m
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q --spider http://127.0.0.1/ || exit 1"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    networks:
+      - sentinel-net
 
+  prometheus:
+    image: prom/prometheus:v3.1.0
+    container_name: sentinel-prometheus
+    command: ["--config.file=/etc/prometheus/prometheus.yml", "--storage.tsdb.path=/prometheus"]
+    volumes:
+      - ./infrastructure/prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - sentinel-prometheus:/prometheus
+    ports:
+      - "127.0.0.1:${PROMETHEUS_PORT:-9090}:9090"
+    cpus: 0.5
+    mem_limit: 512m
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:9090/-/healthy"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+    depends_on:
+      sentinel-api:
+        condition: service_healthy
+      order-api:
+        condition: service_healthy
+      system-exporter:
+        condition: service_healthy
+    networks:
+      - sentinel-net
+
+networks:
+  sentinel-net:
+    driver: bridge
+
+volumes:
+  sentinel-postgres:
+  sentinel-prometheus:

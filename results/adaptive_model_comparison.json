@@ -1,0 +1,150 @@
+{
+  "advisory_only": true,
+  "dataset": "nab_aws_ec2_network_in_5abac7.csv",
+  "evaluation_type": "chronological_untouched_future_test",
+  "generated_at_utc": "2026-12-05T17:50:41.132188+00:00",
+  "leakage_checks": {
+    "causal_features_only": true,
+    "strict_chronological_order": true,
+    "test_labels_excluded_from_fit_and_threshold": true
+  },
+  "models": {
+    "adaptive_thresholds_median_mad_ewma": {
+      "description": "Causal 20-sample rolling median/MAD + EWMA (alpha=0.2) with validation-calibrated threshold",
+      "test": {
+        "anomaly_rows": 14,
+        "confusion_matrix": {
+          "false_negative": 0,
+          "false_positive": 643,
+          "true_negative": 759,
+          "true_positive": 14
+        },
+        "detection_delay_seconds": 0.0,
+        "episodes": 1,
+        "episodes_detected": 1,
+        "f1_score": 0.041728763040238454,
+        "false_negative_rate": 0.0,
+        "false_positive_rate": 0.4586305278174037,
+        "normal_rows": 1402,
+        "precision": 0.0213089802130898,
+        "recall": 1.0,
+        "rows": 1416
+      },
+      "threshold": 8.720965474049855,
+      "threshold_policy": "validation_max_f1",
+      "validation": {
+        "anomaly_rows": 460,
+        "confusion_matrix": {
+          "false_negative": 131,
+          "false_positive": 143,
+          "true_negative": 341,
+          "true_positive": 329
+        },
+        "detection_delay_seconds": 10650.0,
+        "episodes": 2,
+        "episodes_detected": 2,
+        "f1_score": 0.7060085836909872,
+        "false_negative_rate": 0.2847826086956522,
+        "false_positive_rate": 0.29545454545454547,
+        "normal_rows": 484,
+        "precision": 0.6970338983050848,
+        "recall": 0.7152173913043478,
+        "rows": 944
+      }
+    },
+    "existing_statistical_detector": {
+      "description": "Causal 60-sample rolling mean/std z-score >= 3.0",
+      "test": {
+        "anomaly_rows": 14,
+        "confusion_matrix": {
+          "false_negative": 14,
+          "false_positive": 37,
+          "true_negative": 1365,
+          "true_positive": 0
+        },
+        "detection_delay_seconds": null,
+        "episodes": 1,
+        "episodes_detected": 0,
+        "f1_score": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.026390870185449358,
+        "normal_rows": 1402,
+        "precision": 0.0,
+        "recall": 0.0,
+        "rows": 1416
+      },
+      "threshold": 3.0,
+      "threshold_policy": "fixed_3sigma",
+      "validation": {
+        "anomaly_rows": 460,
+        "confusion_matrix": {
+          "false_negative": 441,
+          "false_positive": 12,
+          "true_negative": 472,
+          "true_positive": 19
+        },
+        "detection_delay_seconds": 14400.0,
+        "episodes": 2,
+        "episodes_detected": 2,
+        "f1_score": 0.07739307535641547,
+        "false_negative_rate": 0.9586956521739131,
+        "false_positive_rate": 0.024793388429752067,
+        "normal_rows": 484,
+        "precision": 0.6129032258064516,
+        "recall": 0.041304347826086954,
+        "rows": 944
+      }
+    },
+    "isolation_forest": {
+      "description": "StandardScaler + IsolationForest(n_estimators=100, contamination=0.05) fit on normal train",
+      "test": {
+        "anomaly_rows": 14,
+        "confusion_matrix": {
+          "false_negative": 14,
+          "false_positive": 70,
+          "true_negative": 1332,
+          "true_positive": 0
+        },
+        "detection_delay_seconds": null,
+        "episodes": 1,
+        "episodes_detected": 0,
+        "f1_score": 0.0,
+        "false_negative_rate": 1.0,
+        "false_positive_rate": 0.04992867332382311,
+        "normal_rows": 1402,
+        "precision": 0.0,
+        "recall": 0.0,
+        "rows": 1416
+      },
+      "threshold": 0.0,
+      "threshold_policy": "native_decision_boundary",
+      "validation": {
+        "anomaly_rows": 460,
+        "confusion_matrix": {
+          "false_negative": 400,
+          "false_positive": 10,
+          "true_negative": 474,
+          "true_positive": 60
+        },
+        "detection_delay_seconds": 17700.0,
+        "episodes": 2,
+        "episodes_detected": 2,
+        "f1_score": 0.22641509433962265,
+        "false_negative_rate": 0.8695652173913043,
+        "false_positive_rate": 0.02066115702479339,
+        "normal_rows": 484,
+        "precision": 0.8571428571428571,
+        "recall": 0.13043478260869565,
+        "rows": 944
+      }
+    }
+  },
+  "splits": {
+    "test_anomalies": 14,
+    "test_rows": 1416,
+    "train_anomalies": 0,
+    "train_rows": 2359,
+    "validation_anomalies": 460,
+    "validation_rows": 944
+  }
+}
