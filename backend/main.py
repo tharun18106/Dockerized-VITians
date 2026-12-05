@@ -325,6 +325,7 @@ app.add_middleware(
     allow_methods=["GET", "POST"],
     allow_headers=["Content-Type", "Authorization"],
 )
+logger.info("Configured CORS allowed origins: %s", sorted(cors_origins))
 
 app.include_router(services_router)
 app.include_router(sentinel_router)
