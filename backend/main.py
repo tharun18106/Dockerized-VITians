@@ -346,6 +346,17 @@ class AnalyzeResponse(BaseModel):
     metadata: dict[str, Any] = Field(default_factory=dict)
 
 
+@app.get("/")
+def root() -> dict[str, Any]:
+    """Return service status and API documentation links."""
+    return {
+        "status": "ok",
+        "service": "project-sentinel-backend",
+        "docs_url": "/docs",
+        "health_url": "/health",
+    }
+
+
 @app.get("/health")
 def health() -> dict[str, Any]:
     """Return service status, CORS readiness, and env key status."""
@@ -1055,6 +1066,17 @@ def _service_list(session: Session) -> list[dict[str, Any]]:
         {"id": "order-api", "name": "Order API", **order_api},
         {"id": "database", "name": "Database", **database},
     ]
+
+
+@app.get("/")
+def root() -> dict[str, Any]:
+    """Return service status and API documentation links."""
+    return {
+        "status": "ok",
+        "service": "project-sentinel-backend",
+        "docs_url": "/docs",
+        "health_url": "/health",
+    }
 
 
 @app.get("/health")
