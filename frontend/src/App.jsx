@@ -1,11 +1,20 @@
 import { useEffect, useRef, useState } from "react";
 import { useAuth0 } from "@auth0/auth0-react";
 import {
+  ServicesMonitoringView,
+  ChaosLabView,
+  RecoveryCenterView,
+  AiRcaView,
+  IncidentReportsView,
+  SettingsRolesView,
+} from "./components/CommandCenterViews";
+import {
   Activity,
   AlertTriangle,
   ArrowDownRight,
   ArrowUpRight,
   Bell,
+  Bot,
   Check,
   ChevronRight,
   CircleHelp,
@@ -13,6 +22,8 @@ import {
   Cpu,
   Database,
   FileClock,
+  FileText,
+  Flame,
   Gauge,
   LayoutDashboard,
   ListFilter,
@@ -22,10 +33,12 @@ import {
   RefreshCw,
   Search,
   Server,
+  Settings,
   ShieldAlert,
   ShieldCheck,
   Sparkles,
   Timer,
+  Wrench,
   X,
 } from "lucide-react";
 import {
@@ -168,6 +181,11 @@ function App() {
   const [adaptiveDriftEvents, setAdaptiveDriftEvents] = useState([]);
   const [eventEvaluation, setEventEvaluation] = useState(null);
   const [feedbackRecords, setFeedbackRecords] = useState([]);
+  const [servicesTelemetry, setServicesTelemetry] = useState(null);
+  const [sentinelState, setSentinelState] = useState(null);
+  const [rcaResult, setRcaResult] = useState(null);
+  const [analyzeResult, setAnalyzeResult] = useState(null);
+  const [reportData, setReportData] = useState(null);
   const {
     isAuthenticated,
     isLoading: authLoading,
@@ -251,6 +269,8 @@ function App() {
       ];
       if (includeSupplemental) {
         endpoints.push(
+          ["servicesTelemetry", request("/services/telemetry")],
+          ["sentinelState", request("/sentinel/state")],
           ["audit", request("/api/audit-logs?limit=30")],
           ["logs", request("/api/logs?limit=40")],
           ["mlStatus", request("/api/ml/status")],
@@ -283,6 +303,8 @@ function App() {
         adaptiveDriftEvents: setAdaptiveDriftEvents,
         eventEvaluation: setEventEvaluation,
         feedback: setFeedbackRecords,
+        servicesTelemetry: setServicesTelemetry,
+        sentinelState: setSentinelState,
       };
       results.forEach((result, index) => {
         const [key] = endpoints[index];
@@ -456,11 +478,28 @@ function App() {
     }
   }
 
+  async function runCommandAction(path, options = {}, successMsg = "", setter = null) {
+    try {
+      setError("");
+      const data = await request(path, options);
+      if (setter) setter(data);
+      if (successMsg) setNotice(successMsg);
+      await refresh(true);
+    } catch (err) {
+      setError(err.message || "Request failed.");
+    }
+  }
+
   const nav = [
     ["overview", "Overview", LayoutDashboard],
+    ["services", "Services Monitoring", Server],
+    ["chaos", "Chaos Lab", Flame],
+    ["recovery", "Recovery Center", Wrench],
+    ["shadow", "Anomaly Detection", ShieldAlert],
     ["incidents", "Incidents", Bell, activeIncidents.length],
-    ["shadow", "Adaptive AI & shadow", ShieldAlert],
-    ["history", "History & audit", FileClock],
+    ["rca", "AI Root Cause", Bot],
+    ["reports", "Incident Reports", FileText],
+    ["settings", "Settings & Roles", Settings],
   ];
 
   return (
@@ -636,6 +675,90 @@ function App() {
             onFeedback={submitFeedback}
             onCollectPrometheus={collectPrometheus}
           />}
+
+          {view === "services" && (
+            <ServicesMonitoringView
+              servicesTelemetry={servicesTelemetry}
+              metrics={metrics}
+              onRefresh={() => refresh(true)}
+              onPushObservation={(body) =>
+                runCommandAction("/api/telemetry/observations", { method: "POST", body: JSON.stringify(body) }, "Observation ingested.")
+              }
+              onPushPrometheus={(body) =>
+                runCommandAction("/api/telemetry/prometheus", { method: "POST", body: JSON.stringify(body) }, "Prometheus scrape ingested.")
+              }
+              busy={busy}
+            />
+          )}
+
+          {view === "chaos" && (
+            <ChaosLabView
+              servicesTelemetry={servicesTelemetry}
+              onInjectChaos={(body) =>
+                runCommandAction("/services/chaos", { method: "POST", body: JSON.stringify(body) }, "Chaos fault injected.")
+              }
+              onResetServices={() =>
+                runCommandAction("/services/reset", { method: "POST" }, "All services reset.")
+              }
+              busy={busy}
+            />
+          )}
+
+          {view === "recovery" && (
+            <RecoveryCenterView
+              servicesTelemetry={servicesTelemetry}
+              onRecoverService={(body) =>
+                runCommandAction("/services/recover", { method: "POST", body: JSON.stringify(body) }, "Recovery action executed.")
+              }
+              busy={busy}
+            />
+          )}
+
+          {view === "rca" && (
+            <AiRcaView
+              rcaResult={rcaResult}
+              analyzeResult={analyzeResult}
+              onRunRca={(body) =>
+                runCommandAction("/ai/rca", { method: "POST", body: JSON.stringify(body) }, "AI RCA completed.", setRcaResult)
+              }
+              onRunAnalyze={(body) =>
+                runCommandAction("/api/analyze", { method: "POST", body: JSON.stringify(body) }, "Diagnostic analysis completed.", setAnalyzeResult)
+              }
+              busy={busy}
+            />
+          )}
+
+          {view === "reports" && (
+            <IncidentReportsView
+              sentinelState={sentinelState}
+              reportData={reportData}
+              onFetchReport={(id) =>
+                runCommandAction(`/sentinel/incidents/${encodeURIComponent(id)}/report`, { method: "GET" }, "Incident report loaded.", setReportData)
+              }
+              onToggleMode={(body) =>
+                runCommandAction("/sentinel/mode", { method: "POST", body: JSON.stringify(body) }, "Sentinel mode updated.")
+              }
+              onRunScan={() =>
+                runCommandAction("/sentinel/scan", { method: "POST" }, "Sentinel scan completed.")
+              }
+              onSentinelApprove={(id) =>
+                runCommandAction(`/sentinel/incidents/${encodeURIComponent(id)}/approve`, { method: "POST", body: JSON.stringify({}) }, `Incident #${id} approved.`)
+              }
+              onSentinelReject={(id) =>
+                runCommandAction(`/sentinel/incidents/${encodeURIComponent(id)}/reject`, { method: "POST" }, `Incident #${id} rejected.`)
+              }
+              busy={busy}
+            />
+          )}
+
+          {view === "settings" && (
+            <SettingsRolesView
+              user={user}
+              isAuthenticated={isAuthenticated}
+              health={health}
+              authStatus={authStatus}
+            />
+          )}
 
           {view === "history" && <section className="history-grid">
             <div className="surface history-panel"><div className="section-heading"><div><span className="eyebrow">INCIDENT RECORD</span><h2>Resolved & rejected</h2></div><Search size={16} className="muted-icon" /></div>

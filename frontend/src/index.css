@@ -150,3 +150,15 @@ button:focus-visible, input:focus-visible, select:focus-visible { outline: 2px s
 .shadow-card .field-label { display: block; margin: 11px 0 5px; color: #8fa4a4; font-size: 9px; }.shadow-card input, .shadow-card textarea { width: 100%; padding: 8px 9px; border: 1px solid #2d4047; border-radius: 4px; color: #d7e4de; background: #0e181d; font-size: 9px; }.shadow-card textarea { min-height: 56px; resize: vertical; }.missed-incident-form { display: grid; grid-template-columns: 1fr 1fr auto; gap: 6px; }.missed-incident-form button { white-space: nowrap; }
 .event-metrics { display: grid; grid-template-columns: 1fr 1fr; gap: 7px; margin-top: 13px; padding: 10px; border: 1px solid #2d4146; border-radius: 5px; background: #101b20; }.event-metrics strong, .event-metrics small { grid-column: 1 / -1; }.event-metrics strong { color: #c8d9d2; font-size: 9px; }.event-metrics span { color: #91a7a4; font-size: 8px; }.event-metrics small { color: #74898c; font-size: 8px; line-height: 1.5; }.feedback-history { max-height: 200px; overflow-y: auto; margin-top: 13px; }.feedback-history > strong { padding: 8px 0; color: #c8d9d2; font-size: 9px; }.historical-card > p { color: #94a8a6; font-size: 9px; line-height: 1.6; }
 @media (max-width: 900px) { .shadow-grid { grid-template-columns: 1fr; }.missed-incident-form { grid-template-columns: 1fr; } }
+
+.command-grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); }
+.service-cards-grid { display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); margin-top: 10px; }
+.service-card { padding: 12px; border: 1px solid #22353b; border-radius: 8px; background: #101c20; display: grid; gap: 8px; }
+.service-card-head { display: flex; justify-content: space-between; align-items: center; }
+.service-metrics-row { display: flex; flex-wrap: wrap; gap: 10px; font-size: 11px; color: #9db2b8; }
+.form-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; align-items: center; }
+.form-row input, .form-row select, .form-row textarea { padding: 7px 10px; border: 1px solid #294047; border-radius: 6px; background: #101c20; color: #d7e5df; font-size: 12px; }
+.json-box { margin-top: 10px; padding: 12px; border-radius: 8px; background: #0b1417; border: 1px solid #1e3036; color: #b7d7cc; font-size: 11px; overflow-x: auto; max-height: 360px; }
+.chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.kv-list { display: grid; gap: 8px; margin-top: 10px; font-size: 13px; color: #cfe0da; }
+.text-button.danger { border-color: #6b2b2b; color: #f2a6a6; }
